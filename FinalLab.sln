@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinalLabWeb", "FinalLabWeb\FinalLabWeb.csproj", "{2BCAA01C-6627-4436-9FA9-D7E9C6040C7B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinalChecker", "FinalChecker\FinalChecker.csproj", "{CFEDC2CA-0283-4A38-8353-9D0B49976173}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2BCAA01C-6627-4436-9FA9-D7E9C6040C7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BCAA01C-6627-4436-9FA9-D7E9C6040C7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BCAA01C-6627-4436-9FA9-D7E9C6040C7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BCAA01C-6627-4436-9FA9-D7E9C6040C7B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CFEDC2CA-0283-4A38-8353-9D0B49976173}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CFEDC2CA-0283-4A38-8353-9D0B49976173}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CFEDC2CA-0283-4A38-8353-9D0B49976173}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CFEDC2CA-0283-4A38-8353-9D0B49976173}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

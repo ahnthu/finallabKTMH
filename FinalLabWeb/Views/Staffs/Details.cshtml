@@ -1,0 +1,16 @@
+@model FinalLabWeb.Models.Staff
+<h1>Staff detail</h1>
+<dl class="row">
+    <dt class="col-2">StaffId</dt><dd class="col-10">@Model.StaffId</dd>
+    <dt class="col-2">Name</dt><dd class="col-10">@Model.Name</dd>
+    <dt class="col-2">Email</dt><dd class="col-10">@Model.Email</dd>
+    <dt class="col-2">Phone</dt><dd class="col-10">@Model.Phone</dd>
+    <dt class="col-2">Start date</dt><dd class="col-10">@Model.StartDate.ToShortDateString()</dd>
+    <dt class="col-2">Photo</dt>
+    <dd class="col-10">
+        @if(!string.IsNullOrEmpty(Model.PhotoFileName)) {
+            <img src="@Model.PhotoFileName" width="150" />
+        }
+    </dd>
+</dl>
+<p><a asp-action="Index">Back to list</a></p>

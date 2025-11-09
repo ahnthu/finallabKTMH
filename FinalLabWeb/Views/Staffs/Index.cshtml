@@ -1,0 +1,28 @@
+@model IEnumerable<FinalLabWeb.Models.Staff>
+@{
+    ViewData["Title"] = "Staffs";
+}
+<h1>All Staffs</h1>
+<p><a asp-action="Create">Create new staff</a></p>
+<table class="table">
+    <thead><tr><th>StaffId</th><th>Name</th><th>Email</th><th>Phone</th><th>Start</th><th>Photo</th><th></th></tr></thead>
+    <tbody>
+    @foreach(var s in Model)
+    {
+        <tr>
+            <td>@s.StaffId</td>
+            <td>@s.Name</td>
+            <td>@s.Email</td>
+            <td>@s.Phone</td>
+            <td>@s.StartDate.ToShortDateString()</td>
+            <td>
+                @if(!string.IsNullOrEmpty(s.PhotoFileName))
+                {
+                    <img src="@s.PhotoFileName" width="60" />
+                }
+            </td>
+            <td><a asp-action="Details" asp-route-id="@s.Id">View</a></td>
+        </tr>
+    }
+    </tbody>
+</table>
