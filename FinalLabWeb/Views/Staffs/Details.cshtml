@@ -1,4 +1,4 @@
-@model FinalLabWeb.Models.Staff
+@* @model FinalLabWeb.Models.Staff
 <h1>Staff detail</h1>
 <dl class="row">
     <dt class="col-2">StaffId</dt><dd class="col-10">@Model.StaffId</dd>
@@ -13,4 +13,63 @@
         }
     </dd>
 </dl>
-<p><a asp-action="Index">Back to list</a></p>
+<p><a asp-action="Index">Back to list</a></p> *@
+
+@model FinalLabWeb.Models.Staff
+@{
+    ViewData["Title"] = "Staff Details";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg border-0">
+        <div class="card-header bg-info text-white">
+            <h3 class="mb-0">Staff Details</h3>
+        </div>
+
+        <div class="card-body">
+            <div class="row mb-4">
+                <div class="col-md-8">
+                    <dl class="row mb-0">
+                        <dt class="col-sm-4 fw-bold text-secondary">Staff ID:</dt>
+                        <dd class="col-sm-8">@Model.StaffId</dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Name:</dt>
+                        <dd class="col-sm-8">@Model.Name</dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Email:</dt>
+                        <dd class="col-sm-8">@Model.Email</dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Phone:</dt>
+                        <dd class="col-sm-8">@Model.Phone</dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Start Date:</dt>
+                        <dd class="col-sm-8">@Model.StartDate.ToShortDateString()</dd>
+                    </dl>
+                </div>
+
+                <div class="col-md-4 text-center">
+                    @if (!string.IsNullOrEmpty(Model.PhotoFileName))
+                    {
+                        <img src="@Model.PhotoFileName"
+                             alt="Staff Photo"
+                             class="img-thumbnail shadow-sm mb-2"
+                             style="max-width: 200px; border-radius: 8px;" />
+                    }
+                    else
+                    {
+                        <div class="text-muted fst-italic">No photo available</div>
+                    }
+                </div>
+            </div>
+
+            <div class="d-flex justify-content-between">
+                <a asp-action="Index" class="btn btn-outline-secondary">Back to List</a>
+                <div>
+                    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary me-2">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger">Delete</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

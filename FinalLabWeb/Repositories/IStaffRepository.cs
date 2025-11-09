@@ -8,5 +8,10 @@ namespace FinalLabWeb.Repositories
         IEnumerable<Staff> GetAll();
         Staff GetById(Guid id);
         void Add(Staff staff);
+        
+        // Thêm 2 method mới
+        void Update(Staff staff);
+        void Delete(Guid id);
+        
     }
 }

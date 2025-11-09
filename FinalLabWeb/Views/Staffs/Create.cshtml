@@ -1,58 +1,107 @@
 @model FinalLabWeb.Models.Staff
 @{
-    ViewData["Title"] = "Create staff";
+    ViewData["Title"] = "Create Staff";
 }
 
-<h1>Create Staff</h1>
+<div class="container mt-4">
+    <div class="card shadow-lg border-0">
+        <div class="card-header bg-success text-white">
+            <h3 class="mb-0">Create New Staff</h3>
+        </div>
 
-<form asp-action="Create" method="post" enctype="multipart/form-data">
-    <div class="form-group">
-        <label asp-for="StaffId"></label>
-        <input asp-for="StaffId" class="form-control" required />
-        <span asp-validation-for="StaffId" class="text-danger"></span>
+        <div class="card-body">
+            <form asp-action="Create" method="post" enctype="multipart/form-data">
+                <div asp-validation-summary="All" class="text-danger mb-3"></div>
+
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label asp-for="StaffId" class="form-label fw-bold"></label>
+                        <input asp-for="StaffId" class="form-control" placeholder="Enter Staff ID" required />
+                        <span asp-validation-for="StaffId" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="Name" class="form-label fw-bold"></label>
+                        <input asp-for="Name" class="form-control" placeholder="Enter full name" required />
+                        <span asp-validation-for="Name" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="Email" class="form-label fw-bold"></label>
+                        <input 
+                            asp-for="Email" 
+                            class="form-control"
+                            pattern="^[A-Za-z0-9._%+\-]+@@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$"
+                            title="Please enter a valid email address" 
+                            required />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="Phone" class="form-label fw-bold"></label>
+                        <input 
+                            asp-for="Phone" 
+                            class="form-control"
+                            placeholder="e.g. 0901234567"
+                            pattern="^(?:\+84|0)(?:3|5|7|8|9)\d{8}$"
+                            title="Please enter a valid Vietnamese phone number"
+                            required />
+                        <span asp-validation-for="Phone" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="StartDate" class="form-label fw-bold"></label>
+                        <input asp-for="StartDate" class="form-control" type="date" required />
+                        <span asp-validation-for="StartDate" class="text-danger"></span>
+                    </div>
+
+                    <!-- Vùng upload & preview ảnh (đồng bộ với Edit) -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-bold">Photo</label>
+
+                        <!-- Hiển thị ảnh xem trước -->
+                        <div class="mb-2">
+                            <img id="photoPreview"
+                                 src="#"
+                                 alt="Photo preview"
+                                 class="img-thumbnail shadow-sm d-none"
+                                 style="max-width: 180px; border-radius: 8px;" />
+                        </div>
+
+                        <!-- Input chọn ảnh -->
+                        <input type="file" id="photoInput" name="photo" accept="image/*" class="form-control" required />
+                    </div>
+                </div>
+
+                <div class="mt-4 d-flex justify-content-between">
+                    <a asp-action="Index" class="btn btn-outline-secondary">Back to List</a>
+                    <button type="submit" class="btn btn-success px-4">Create Staff</button>
+                </div>
+            </form>
+        </div>
     </div>
-
-    <div class="form-group">
-        <label asp-for="Name"></label>
-        <input asp-for="Name" class="form-control" required />
-        <span asp-validation-for="Name" class="text-danger"></span>
-    </div>
-
-    <div class="form-group">
-        <label asp-for="Email"></label>
-        <!-- ✅ Fixed regex: removed double @@ and escaped '-' -->
-        <input 
-            asp-for="Email" 
-            class="form-control"
-            pattern="^[A-Za-z0-9._%+\-]+@@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$"
-            title="Please enter a valid email address" 
-            required />
-        <span asp-validation-for="Email" class="text-danger"></span>
-    </div>
-
-    <div class="form-group">
-        <label asp-for="Phone"></label>
-        <!-- ✅ Added title + required -->
-        <input asp-for="Phone" class="form-control"
-               pattern="^(?:\+84|0)(?:3|5|7|8|9)\d{8}$"
-               title="Please enter a valid Vietnamese phone number" required />
-        <span asp-validation-for="Phone" class="text-danger"></span>
-    </div>
-
-    <div class="form-group">
-        <label asp-for="StartDate"></label>
-        <input asp-for="StartDate" class="form-control" type="date" required />
-        <span asp-validation-for="StartDate" class="text-danger"></span>
-    </div>
-
-    <div class="form-group">
-        <label>Photo</label>
-        <input type="file" name="photo" accept="image/*" required />
-    </div>
-
-    <button type="submit" class="btn btn-primary mt-2">Create</button>
-</form>
+</div>
 
 @section Scripts {
     <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        // Hiển thị ảnh xem trước khi chọn file
+        document.getElementById("photoInput").addEventListener("change", function (event) {
+            const file = event.target.files[0];
+            const preview = document.getElementById("photoPreview");
+
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function (e) {
+                    preview.src = e.target.result;
+                    preview.classList.remove("d-none");
+                };
+                reader.readAsDataURL(file);
+            } else {
+                preview.src = "#";
+                preview.classList.add("d-none");
+            }
+        });
+    </script>
 }

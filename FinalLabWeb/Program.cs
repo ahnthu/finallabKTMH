@@ -7,6 +7,8 @@ builder.Services.AddControllersWithViews();
 builder.Services.AddSingleton<FinalLabWeb.Repositories.IStaffRepository, FinalLabWeb.Repositories.InMemoryStaffRepository>();
 builder.Services.AddScoped<FinalLabWeb.Services.IStaffService, FinalLabWeb.Services.StaffService>();
 
+
+
 var app = builder.Build();
 
 if (!app.Environment.IsDevelopment())

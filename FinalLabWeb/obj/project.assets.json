@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/anhthu/Downloads/CTU/Nam4/HK1/TH_KCMH/FinalLab/FinalLabWeb/FinalLabWeb.csproj",
+      "projectUniqueName": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/FinalLabWeb.csproj",
       "projectName": "FinalLabWeb",
-      "projectPath": "/Users/anhthu/Downloads/CTU/Nam4/HK1/TH_KCMH/FinalLab/FinalLabWeb/FinalLabWeb.csproj",
+      "projectPath": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/FinalLabWeb.csproj",
       "packagesPath": "/Users/anhthu/.nuget/packages/",
-      "outputPath": "/Users/anhthu/Downloads/CTU/Nam4/HK1/TH_KCMH/FinalLab/FinalLabWeb/obj/",
+      "outputPath": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/anhthu/.nuget/NuGet/NuGet.Config"

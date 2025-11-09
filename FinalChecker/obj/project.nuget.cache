@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Nx5lliRKWwI=",
+  "dgSpecHash": "jMfK3Qf52MA=",
   "success": true,
-  "projectFilePath": "/Users/anhthu/Downloads/CTU/Nam4/HK1/TH_KCMH/FinalLab/FinalChecker/FinalChecker.csproj",
+  "projectFilePath": "/Users/anhthu/Desktop/finallabKTMH/FinalChecker/FinalChecker.csproj",
   "expectedPackageFiles": [
     "/Users/anhthu/.nuget/packages/coverlet.collector/6.0.0/coverlet.collector.6.0.0.nupkg.sha512",
     "/Users/anhthu/.nuget/packages/fluentassertions/6.12.0/fluentassertions.6.12.0.nupkg.sha512",

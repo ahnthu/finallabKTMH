@@ -9,5 +9,8 @@ namespace FinalLabWeb.Services
         IEnumerable<Staff> GetAll();
         Staff GetById(Guid id);
         void Create(Staff staff);
+        // Thêm
+        void Update(Staff staff);
+        void Delete(Guid id);
     }
 }

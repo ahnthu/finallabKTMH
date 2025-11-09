@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using FinalLabWeb.Models;
 using FinalLabWeb.Repositories;
+using System.Linq;
 
 namespace FinalLabWeb.Services
 {
@@ -29,5 +30,20 @@ namespace FinalLabWeb.Services
 
             _repo.Add(staff);
         }
+        public void Update(Staff staff)
+        {
+            var existing = _repo.GetById(staff.Id);
+            if (existing == null) throw new ArgumentException("Staff not found");
+            _repo.Update(staff);
+        }
+
+        public void Delete(Guid id)
+        {
+            var existing = _repo.GetAll().FirstOrDefault(s => s.Id == id);
+            if (existing != null)
+                _repo.Delete(id); // gọi Delete trong repository
+        }
+
+
     }
 }

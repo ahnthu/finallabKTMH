@@ -1,0 +1,73 @@
+@* @model FinalLabWeb.Models.Staff
+<h1>Delete Staff</h1>
+<p>Are you sure you want to delete @Model.Name?</p>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit">Yes, Delete</button>
+    <a asp-action="Index">Cancel</a>
+</form> *@
+
+@model FinalLabWeb.Models.Staff
+@{
+    ViewData["Title"] = "Delete Staff";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg border-0">
+        <div class="card-header bg-danger text-white">
+            <h3 class="mb-0">Delete Staff</h3>
+        </div>
+
+        <div class="card-body">
+            <div class="alert alert-warning" role="alert">
+                <strong>Warning:</strong> Are you sure you want to delete <strong>@Model.Name</strong>?<br />
+                This action cannot be undone.
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-md-8">
+                    <dl class="row mb-0">
+                        <dt class="col-sm-4 fw-bold text-secondary">Staff ID:</dt>
+                        <dd class="col-sm-8">@Model.StaffId</dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Email:</dt>
+                        <dd class="col-sm-8">@Model.Email</dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Phone:</dt>
+                        <dd class="col-sm-8">@Model.Phone</dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Start Date:</dt>
+                        <dd class="col-sm-8">@Model.StartDate.ToShortDateString()</dd>
+                    </dl>
+                </div>
+
+                <div class="col-md-4 text-center">
+                    @if (!string.IsNullOrEmpty(Model.PhotoFileName))
+                    {
+                        <img src="@Model.PhotoFileName"
+                             alt="Staff Photo"
+                             class="img-thumbnail shadow-sm mb-2"
+                             style="max-width: 200px; border-radius: 8px;" />
+                    }
+                    else
+                    {
+                        <div class="text-muted fst-italic">No photo available</div>
+                    }
+                </div>
+            </div>
+
+            <form asp-action="Delete" method="post">
+                <input type="hidden" asp-for="Id" />
+                <div class="d-flex justify-content-between">
+                    <a asp-action="Index" class="btn btn-outline-secondary">
+                        Cancel
+                    </a>
+                    <button type="submit" class="btn btn-danger px-4">
+                        Yes, Delete
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

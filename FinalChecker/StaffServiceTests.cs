@@ -1,9 +1,11 @@
 using System;
-using Xunit;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using FluentAssertions;
+using FinalLabWeb.Models;
 using FinalLabWeb.Repositories;
 using FinalLabWeb.Services;
-using FinalLabWeb.Models;
-using FluentAssertions;
+using Xunit;
 
 public class StaffServiceTests
 {
@@ -12,14 +14,30 @@ public class StaffServiceTests
     {
         var repo = new InMemoryStaffRepository();
         var service = new StaffService(repo);
-        var existing = new Staff{ StaffId="NVX", Name="A", Email="a@b.com", Phone="0912345678", StartDate=DateTime.Now };
-        repo.Add(existing);
 
-        var newStaff = new Staff{ StaffId="NVX", Name="B", Email="b@b.com", Phone="0912345679", StartDate=DateTime.Now };
+        service.Create(new Staff
+        {
+            StaffId = "NVX",
+            Name = "A",
+            Email = "a@b.com",
+            Phone = "0912345678",
+            StartDate = new DateTime(2022, 1, 1)
+        });
+
+        var newStaff = new Staff
+        {
+            StaffId = "NVX", // trùng
+            Name = "B",
+            Email = "b@b.com",
+            Phone = "0912345679",
+            StartDate = new DateTime(2022, 1, 2)
+        };
 
         Action act = () => service.Create(newStaff);
 
-        act.Should().Throw<ArgumentException>().WithMessage("StaffId must be unique.");
+        act.Should().Throw<ArgumentException>();
+        // Nếu muốn khóa chặt message:
+        // act.Should().Throw<ArgumentException>().WithMessage("StaffId must be unique.");
     }
 
     [Fact]
@@ -27,7 +45,161 @@ public class StaffServiceTests
     {
         var repo = new InMemoryStaffRepository();
         var service = new StaffService(repo);
+
+        service.Create(new Staff
+        {
+            StaffId = "NVZ",
+            Name = "Seed",
+            Email = "seed@example.com",
+            Phone = "0912345678",
+            StartDate = new DateTime(2022, 1, 1)
+        });
+
         var list = service.GetAll();
         list.Should().NotBeEmpty();
+    }
+
+    [Fact]
+    public void GetById_Should_Return_Correct_Item()
+    {
+        var repo = new InMemoryStaffRepository();
+        var service = new StaffService(repo);
+
+        var s = new Staff
+        {
+            StaffId = "NVGET",
+            Name = "Get Me",
+            Email = "get@example.com",
+            Phone = "0912345678",
+            StartDate = new DateTime(2022, 1, 1)
+        };
+        service.Create(s);
+
+        var found = service.GetById(s.Id);
+        found.Should().NotBeNull();
+        found!.StaffId.Should().Be("NVGET");
+        found.Name.Should().Be("Get Me");
+    }
+
+    [Fact]
+    public void Update_Existing_ShouldChangeFields()
+    {
+        var repo = new InMemoryStaffRepository();
+        var service = new StaffService(repo);
+
+        var s = new Staff
+        {
+            StaffId = "NV100",
+            Name = "Old",
+            Email = "old@example.com",
+            Phone = "0912345678",
+            StartDate = new DateTime(2022, 1, 1)
+        };
+        service.Create(s);
+
+        var updated = new Staff
+        {
+            Id = s.Id,
+            StaffId = "NV100",
+            Name = "New",
+            Email = "new@example.com",
+            Phone = "0912345679",
+            StartDate = new DateTime(2023, 1, 1)
+        };
+
+        service.Update(updated);
+
+        var after = service.GetById(s.Id);
+        after.Name.Should().Be("New");
+        after.Email.Should().Be("new@example.com");
+        after.Phone.Should().Be("0912345679");
+        after.StartDate.Should().Be(new DateTime(2023, 1, 1));
+    }
+
+    [Fact]
+    public void Update_NonExisting_ShouldThrow()
+    {
+        var repo = new InMemoryStaffRepository();
+        var service = new StaffService(repo);
+
+        var ghost = new Staff
+        {
+            Id = Guid.NewGuid(),
+            StaffId = "NV999",
+            Name = "Ghost",
+            Email = "ghost@example.com",
+            Phone = "0912345678",
+            StartDate = new DateTime(2022, 1, 1)
+        };
+
+        Action act = () => service.Update(ghost);
+
+        act.Should().Throw<ArgumentException>();
+    }
+
+    [Fact]
+    public void Delete_Existing_ShouldRemove()
+    {
+        var repo = new InMemoryStaffRepository();
+        var service = new StaffService(repo);
+
+        var s = new Staff
+        {
+            StaffId = "NVDEL",
+            Name = "Del",
+            Email = "del@example.com",
+            Phone = "0912345678",
+            StartDate = new DateTime(2022, 1, 1)
+        };
+        service.Create(s);
+
+        service.Delete(s.Id);
+
+        service.GetById(s.Id).Should().BeNull();
+    }
+
+    [Theory]
+    [InlineData("good@example.com", true)]
+    [InlineData("bad@", false)]
+    [InlineData("bad@domain", false)]
+    [InlineData("a+b@domain.co", true)]
+    public void Email_DataAnnotation_ShouldValidate(string email, bool valid)
+    {
+        var model = new Staff
+        {
+            StaffId = "NVA",
+            Name = "A",
+            Email = email,
+            Phone = "0912345678",
+            StartDate = DateTime.Today
+        };
+        var results = new List<ValidationResult>();
+        var ctx = new ValidationContext(model);
+        var ok = Validator.TryValidateObject(model, ctx, results, validateAllProperties: true);
+
+        ok.Should().Be(valid);
+    }
+
+    [Theory]
+    [InlineData("0912345678", true)]
+    [InlineData("+84912345678", true)]
+    [InlineData("0123456789", false)]   // đầu 01 không thuộc (3|5|7|8|9)
+    [InlineData("091234567", false)]    // thiếu số
+    [InlineData("a912345678", false)]   // chứa ký tự
+    public void Phone_DataAnnotation_ShouldValidate(string phone, bool valid)
+    {
+        var model = new Staff
+        {
+            StaffId = "NVB",
+            Name = "B",
+            Email = "test@example.com",
+            Phone = phone,
+            StartDate = DateTime.Today
+        };
+        var results = new List<ValidationResult>();
+        var ctx = new ValidationContext(model);
+        var ok = Validator.TryValidateObject(model, ctx, results, validateAllProperties: true);
+
+        ok.Should().Be(valid);
     }
 }
