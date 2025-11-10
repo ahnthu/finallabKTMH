@@ -8,19 +8,19 @@
     "net8.0": []
   },
   "packageFolders": {
-    "C:\\Users\\Admin\\.nuget\\packages\\": {}
+    "/Users/anhthu/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\FinalLabWeb.csproj",
+      "projectUniqueName": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/FinalLabWeb.csproj",
       "projectName": "FinalLabWeb",
-      "projectPath": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\FinalLabWeb.csproj",
-      "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-      "outputPath": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\obj\\",
+      "projectPath": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/FinalLabWeb.csproj",
+      "packagesPath": "/Users/anhthu/.nuget/packages/",
+      "outputPath": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "/Users/anhthu/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
@@ -67,7 +67,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.401/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

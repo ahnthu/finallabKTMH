@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "Kguds9Yn+k/LdjicEz/NhR0gUnGvasbm3O/yiAVI6bA=",
+  "Hash": "ZjHesGfGXBYkVXjJ2yxE8Zt76b43UKZHqzu/U5qNTiA=",
   "Source": "FinalLabWeb",
   "BasePath": "_content/FinalLabWeb",
   "Mode": "Default",
@@ -8,19 +8,19 @@
   "ReferencedProjectsConfiguration": [],
   "DiscoveryPatterns": [
     {
-      "Name": "FinalLabWeb\\wwwroot",
+      "Name": "FinalLabWeb/wwwroot",
       "Source": "FinalLabWeb",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "Pattern": "**"
     }
   ],
   "Assets": [
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\obj\\Debug\\net8.0\\scopedcss\\bundle\\FinalLabWeb.styles.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/obj/Debug/net8.0/scopedcss/bundle/FinalLabWeb.styles.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Computed",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/obj/Debug/net8.0/scopedcss/bundle/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "FinalLabWeb.styles.css",
       "AssetKind": "All",
@@ -33,13 +33,13 @@
       "AssetTraitValue": "ApplicationBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\obj\\Debug\\net8.0\\scopedcss\\bundle\\FinalLabWeb.styles.css"
+      "OriginalItemSpec": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/obj/Debug/net8.0/scopedcss/bundle/FinalLabWeb.styles.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\FinalLabWeb.bundle.scp.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/obj/Debug/net8.0/scopedcss/projectbundle/FinalLabWeb.bundle.scp.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Computed",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/obj/Debug/net8.0/scopedcss/projectbundle/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "FinalLabWeb.bundle.scp.css",
       "AssetKind": "All",
@@ -52,13 +52,13 @@
       "AssetTraitValue": "ProjectBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\FinalLabWeb.bundle.scp.css"
+      "OriginalItemSpec": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/obj/Debug/net8.0/scopedcss/projectbundle/FinalLabWeb.bundle.scp.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\css\\site.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/css/site.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "css/site.css",
       "AssetKind": "All",
@@ -71,13 +71,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\css\\site.css"
+      "OriginalItemSpec": "wwwroot/css/site.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\favicon.ico",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/favicon.ico",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "favicon.ico",
       "AssetKind": "All",
@@ -90,13 +90,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\favicon.ico"
+      "OriginalItemSpec": "wwwroot/favicon.ico"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\js\\site.js",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/js/site.js",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "js/site.js",
       "AssetKind": "All",
@@ -109,13 +109,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\js\\site.js"
+      "OriginalItemSpec": "wwwroot/js/site.js"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.css",
       "AssetKind": "All",
@@ -128,13 +128,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.css.map",
       "AssetKind": "All",
@@ -147,13 +147,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.min.css",
       "AssetKind": "All",
@@ -166,13 +166,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
       "AssetKind": "All",
@@ -185,13 +185,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
       "AssetKind": "All",
@@ -204,13 +204,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
       "AssetKind": "All",
@@ -223,13 +223,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
       "AssetKind": "All",
@@ -242,13 +242,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
       "AssetKind": "All",
@@ -261,13 +261,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.css",
       "AssetKind": "All",
@@ -280,13 +280,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.css.map",
       "AssetKind": "All",
@@ -299,13 +299,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.min.css",
       "AssetKind": "All",
@@ -318,13 +318,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
       "AssetKind": "All",
@@ -337,13 +337,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
       "AssetKind": "All",
@@ -356,13 +356,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
       "AssetKind": "All",
@@ -375,13 +375,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
       "AssetKind": "All",
@@ -394,13 +394,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
       "AssetKind": "All",
@@ -413,13 +413,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.css",
       "AssetKind": "All",
@@ -432,13 +432,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.css.map",
       "AssetKind": "All",
@@ -451,13 +451,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.min.css",
       "AssetKind": "All",
@@ -470,13 +470,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
       "AssetKind": "All",
@@ -489,13 +489,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
       "AssetKind": "All",
@@ -508,13 +508,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
       "AssetKind": "All",
@@ -527,13 +527,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
       "AssetKind": "All",
@@ -546,13 +546,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
       "AssetKind": "All",
@@ -565,13 +565,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.css",
       "AssetKind": "All",
@@ -584,13 +584,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap.css.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.css.map",
       "AssetKind": "All",
@@ -603,13 +603,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap.css.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min.css",
       "AssetKind": "All",
@@ -622,13 +622,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap.min.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min.css.map",
       "AssetKind": "All",
@@ -641,13 +641,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.css",
       "AssetKind": "All",
@@ -660,13 +660,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.css.map",
       "AssetKind": "All",
@@ -679,13 +679,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.min.css",
       "AssetKind": "All",
@@ -698,13 +698,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
       "AssetKind": "All",
@@ -717,13 +717,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.js",
       "AssetKind": "All",
@@ -736,13 +736,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.js.map",
       "AssetKind": "All",
@@ -755,13 +755,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min.js",
       "AssetKind": "All",
@@ -774,13 +774,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
       "AssetKind": "All",
@@ -793,13 +793,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.js",
       "AssetKind": "All",
@@ -812,13 +812,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.js.map",
       "AssetKind": "All",
@@ -831,13 +831,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.min.js",
       "AssetKind": "All",
@@ -850,13 +850,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
       "AssetKind": "All",
@@ -869,13 +869,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/js/bootstrap.js",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.js",
       "AssetKind": "All",
@@ -888,13 +888,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/js/bootstrap.js"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/js/bootstrap.js.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.js.map",
       "AssetKind": "All",
@@ -907,13 +907,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/js/bootstrap.js.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.min.js",
       "AssetKind": "All",
@@ -926,13 +926,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/js/bootstrap.min.js"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.min.js.map",
       "AssetKind": "All",
@@ -945,13 +945,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/dist/js/bootstrap.min.js.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/bootstrap/LICENSE",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/bootstrap/LICENSE",
       "AssetKind": "All",
@@ -964,13 +964,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\LICENSE"
+      "OriginalItemSpec": "wwwroot/lib/bootstrap/LICENSE"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
       "AssetKind": "All",
@@ -983,13 +983,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+      "OriginalItemSpec": "wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
       "AssetKind": "All",
@@ -1002,13 +1002,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+      "OriginalItemSpec": "wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/jquery-validation-unobtrusive/LICENSE.txt",
       "AssetKind": "All",
@@ -1021,13 +1021,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+      "OriginalItemSpec": "wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/jquery-validation/dist/additional-methods.js",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/jquery-validation/dist/additional-methods.js",
       "AssetKind": "All",
@@ -1040,13 +1040,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js"
+      "OriginalItemSpec": "wwwroot/lib/jquery-validation/dist/additional-methods.js"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/jquery-validation/dist/additional-methods.min.js",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/jquery-validation/dist/additional-methods.min.js",
       "AssetKind": "All",
@@ -1059,13 +1059,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+      "OriginalItemSpec": "wwwroot/lib/jquery-validation/dist/additional-methods.min.js"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/jquery-validation/dist/jquery.validate.js",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate.js",
       "AssetKind": "All",
@@ -1078,13 +1078,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js"
+      "OriginalItemSpec": "wwwroot/lib/jquery-validation/dist/jquery.validate.js"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate.min.js",
       "AssetKind": "All",
@@ -1097,13 +1097,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+      "OriginalItemSpec": "wwwroot/lib/jquery-validation/dist/jquery.validate.min.js"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/jquery-validation/LICENSE.md",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/jquery-validation/LICENSE.md",
       "AssetKind": "All",
@@ -1116,13 +1116,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\LICENSE.md"
+      "OriginalItemSpec": "wwwroot/lib/jquery-validation/LICENSE.md"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/jquery/dist/jquery.js",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/jquery/dist/jquery.js",
       "AssetKind": "All",
@@ -1135,13 +1135,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.js"
+      "OriginalItemSpec": "wwwroot/lib/jquery/dist/jquery.js"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/jquery/dist/jquery.min.js",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/jquery/dist/jquery.min.js",
       "AssetKind": "All",
@@ -1154,13 +1154,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.js"
+      "OriginalItemSpec": "wwwroot/lib/jquery/dist/jquery.min.js"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/jquery/dist/jquery.min.map",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/jquery/dist/jquery.min.map",
       "AssetKind": "All",
@@ -1173,13 +1173,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.map"
+      "OriginalItemSpec": "wwwroot/lib/jquery/dist/jquery.min.map"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/lib/jquery/LICENSE.txt",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "lib/jquery/LICENSE.txt",
       "AssetKind": "All",
@@ -1192,13 +1192,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\lib\\jquery\\LICENSE.txt"
+      "OriginalItemSpec": "wwwroot/lib/jquery/LICENSE.txt"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\038cdc25-608a-49b2-80ec-817c617e2c35.JPG",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/038cdc25-608a-49b2-80ec-817c617e2c35.JPG",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/038cdc25-608a-49b2-80ec-817c617e2c35.JPG",
       "AssetKind": "All",
@@ -1211,13 +1211,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\038cdc25-608a-49b2-80ec-817c617e2c35.JPG"
+      "OriginalItemSpec": "wwwroot/uploads/038cdc25-608a-49b2-80ec-817c617e2c35.JPG"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\084db1a7-50c5-438f-80dd-318bedd61186.jpg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/084db1a7-50c5-438f-80dd-318bedd61186.jpg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/084db1a7-50c5-438f-80dd-318bedd61186.jpg",
       "AssetKind": "All",
@@ -1230,13 +1230,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\084db1a7-50c5-438f-80dd-318bedd61186.jpg"
+      "OriginalItemSpec": "wwwroot/uploads/084db1a7-50c5-438f-80dd-318bedd61186.jpg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\11709be5-7505-4b76-8708-68875be0d888.JPG",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/11709be5-7505-4b76-8708-68875be0d888.JPG",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/11709be5-7505-4b76-8708-68875be0d888.JPG",
       "AssetKind": "All",
@@ -1249,13 +1249,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\11709be5-7505-4b76-8708-68875be0d888.JPG"
+      "OriginalItemSpec": "wwwroot/uploads/11709be5-7505-4b76-8708-68875be0d888.JPG"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\11c75062-5509-4f7e-9586-b4a86d1955ce.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/11c75062-5509-4f7e-9586-b4a86d1955ce.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/11c75062-5509-4f7e-9586-b4a86d1955ce.png",
       "AssetKind": "All",
@@ -1268,13 +1268,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\11c75062-5509-4f7e-9586-b4a86d1955ce.png"
+      "OriginalItemSpec": "wwwroot/uploads/11c75062-5509-4f7e-9586-b4a86d1955ce.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\14717575-872a-48b6-bd79-5817171aa70f.jpg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/14717575-872a-48b6-bd79-5817171aa70f.jpg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/14717575-872a-48b6-bd79-5817171aa70f.jpg",
       "AssetKind": "All",
@@ -1287,13 +1287,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\14717575-872a-48b6-bd79-5817171aa70f.jpg"
+      "OriginalItemSpec": "wwwroot/uploads/14717575-872a-48b6-bd79-5817171aa70f.jpg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\18761eb1-8111-4929-a58c-56119c476aec.jpeg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/18761eb1-8111-4929-a58c-56119c476aec.jpeg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/18761eb1-8111-4929-a58c-56119c476aec.jpeg",
       "AssetKind": "All",
@@ -1306,13 +1306,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\18761eb1-8111-4929-a58c-56119c476aec.jpeg"
+      "OriginalItemSpec": "wwwroot/uploads/18761eb1-8111-4929-a58c-56119c476aec.jpeg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\1d0d9531-0382-4e68-8c03-1a6021e26856.jpeg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/1d0d9531-0382-4e68-8c03-1a6021e26856.jpeg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/1d0d9531-0382-4e68-8c03-1a6021e26856.jpeg",
       "AssetKind": "All",
@@ -1325,13 +1325,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\1d0d9531-0382-4e68-8c03-1a6021e26856.jpeg"
+      "OriginalItemSpec": "wwwroot/uploads/1d0d9531-0382-4e68-8c03-1a6021e26856.jpeg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\1e2d1cf7-c9d8-435d-9c2d-4d5974224bda.jpg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/1e2d1cf7-c9d8-435d-9c2d-4d5974224bda.jpg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/1e2d1cf7-c9d8-435d-9c2d-4d5974224bda.jpg",
       "AssetKind": "All",
@@ -1344,13 +1344,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\1e2d1cf7-c9d8-435d-9c2d-4d5974224bda.jpg"
+      "OriginalItemSpec": "wwwroot/uploads/1e2d1cf7-c9d8-435d-9c2d-4d5974224bda.jpg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\31f25c1d-2e65-4431-b625-7635684abb07.jpg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/31f25c1d-2e65-4431-b625-7635684abb07.jpg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/31f25c1d-2e65-4431-b625-7635684abb07.jpg",
       "AssetKind": "All",
@@ -1363,13 +1363,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\31f25c1d-2e65-4431-b625-7635684abb07.jpg"
+      "OriginalItemSpec": "wwwroot/uploads/31f25c1d-2e65-4431-b625-7635684abb07.jpg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\40282954-5d50-4325-89ca-a882a6063480.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/40282954-5d50-4325-89ca-a882a6063480.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/40282954-5d50-4325-89ca-a882a6063480.png",
       "AssetKind": "All",
@@ -1382,13 +1382,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\40282954-5d50-4325-89ca-a882a6063480.png"
+      "OriginalItemSpec": "wwwroot/uploads/40282954-5d50-4325-89ca-a882a6063480.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\4e85a329-b20d-44ab-b4ff-903b9b3a8d92.jpeg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/4e85a329-b20d-44ab-b4ff-903b9b3a8d92.jpeg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/4e85a329-b20d-44ab-b4ff-903b9b3a8d92.jpeg",
       "AssetKind": "All",
@@ -1401,13 +1401,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\4e85a329-b20d-44ab-b4ff-903b9b3a8d92.jpeg"
+      "OriginalItemSpec": "wwwroot/uploads/4e85a329-b20d-44ab-b4ff-903b9b3a8d92.jpeg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\53867c68-6dac-47fb-a748-195746dbe9c8.jpg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/53867c68-6dac-47fb-a748-195746dbe9c8.jpg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/53867c68-6dac-47fb-a748-195746dbe9c8.jpg",
       "AssetKind": "All",
@@ -1420,13 +1420,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\53867c68-6dac-47fb-a748-195746dbe9c8.jpg"
+      "OriginalItemSpec": "wwwroot/uploads/53867c68-6dac-47fb-a748-195746dbe9c8.jpg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\558413a9-118e-434d-b3b6-4d1f9e97ba32.jpg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/558413a9-118e-434d-b3b6-4d1f9e97ba32.jpg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/558413a9-118e-434d-b3b6-4d1f9e97ba32.jpg",
       "AssetKind": "All",
@@ -1439,13 +1439,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\558413a9-118e-434d-b3b6-4d1f9e97ba32.jpg"
+      "OriginalItemSpec": "wwwroot/uploads/558413a9-118e-434d-b3b6-4d1f9e97ba32.jpg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\57a62f12-e068-4b5d-a52f-632800f44e68.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/57a62f12-e068-4b5d-a52f-632800f44e68.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/57a62f12-e068-4b5d-a52f-632800f44e68.png",
       "AssetKind": "All",
@@ -1458,13 +1458,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\57a62f12-e068-4b5d-a52f-632800f44e68.png"
+      "OriginalItemSpec": "wwwroot/uploads/57a62f12-e068-4b5d-a52f-632800f44e68.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\58d82a9f-320f-4fdc-9b22-2dc19ad5fcdc.jpg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/58d82a9f-320f-4fdc-9b22-2dc19ad5fcdc.jpg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/58d82a9f-320f-4fdc-9b22-2dc19ad5fcdc.jpg",
       "AssetKind": "All",
@@ -1477,13 +1477,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\58d82a9f-320f-4fdc-9b22-2dc19ad5fcdc.jpg"
+      "OriginalItemSpec": "wwwroot/uploads/58d82a9f-320f-4fdc-9b22-2dc19ad5fcdc.jpg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\614428ee-0fc0-4544-bde0-8e322aa49b5a.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/614428ee-0fc0-4544-bde0-8e322aa49b5a.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/614428ee-0fc0-4544-bde0-8e322aa49b5a.png",
       "AssetKind": "All",
@@ -1496,13 +1496,32 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\614428ee-0fc0-4544-bde0-8e322aa49b5a.png"
+      "OriginalItemSpec": "wwwroot/uploads/614428ee-0fc0-4544-bde0-8e322aa49b5a.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\654a8dfa-f575-457d-8e16-486c22ad909e.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/634b7501-4fab-4254-89af-0dfd9187aae6.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
+      "BasePath": "_content/FinalLabWeb",
+      "RelativePath": "uploads/634b7501-4fab-4254-89af-0dfd9187aae6.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/uploads/634b7501-4fab-4254-89af-0dfd9187aae6.png"
+    },
+    {
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/654a8dfa-f575-457d-8e16-486c22ad909e.png",
+      "SourceId": "FinalLabWeb",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/654a8dfa-f575-457d-8e16-486c22ad909e.png",
       "AssetKind": "All",
@@ -1515,13 +1534,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\654a8dfa-f575-457d-8e16-486c22ad909e.png"
+      "OriginalItemSpec": "wwwroot/uploads/654a8dfa-f575-457d-8e16-486c22ad909e.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\6839e37b-08bd-47b1-ac49-7cc4208269c1.jpg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/6839e37b-08bd-47b1-ac49-7cc4208269c1.jpg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/6839e37b-08bd-47b1-ac49-7cc4208269c1.jpg",
       "AssetKind": "All",
@@ -1534,13 +1553,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\6839e37b-08bd-47b1-ac49-7cc4208269c1.jpg"
+      "OriginalItemSpec": "wwwroot/uploads/6839e37b-08bd-47b1-ac49-7cc4208269c1.jpg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\697877d9-398c-49c7-8474-784f778845cd.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/697877d9-398c-49c7-8474-784f778845cd.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/697877d9-398c-49c7-8474-784f778845cd.png",
       "AssetKind": "All",
@@ -1553,13 +1572,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\697877d9-398c-49c7-8474-784f778845cd.png"
+      "OriginalItemSpec": "wwwroot/uploads/697877d9-398c-49c7-8474-784f778845cd.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\704a72b9-20dd-49e2-b390-14d0715eea31.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/704a72b9-20dd-49e2-b390-14d0715eea31.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/704a72b9-20dd-49e2-b390-14d0715eea31.png",
       "AssetKind": "All",
@@ -1572,13 +1591,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\704a72b9-20dd-49e2-b390-14d0715eea31.png"
+      "OriginalItemSpec": "wwwroot/uploads/704a72b9-20dd-49e2-b390-14d0715eea31.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\7b2502aa-1f1f-4234-806c-7ec9bddabe24.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/7b2502aa-1f1f-4234-806c-7ec9bddabe24.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/7b2502aa-1f1f-4234-806c-7ec9bddabe24.png",
       "AssetKind": "All",
@@ -1591,13 +1610,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\7b2502aa-1f1f-4234-806c-7ec9bddabe24.png"
+      "OriginalItemSpec": "wwwroot/uploads/7b2502aa-1f1f-4234-806c-7ec9bddabe24.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\7b672690-539d-4ad1-9ab2-5e8ad8062f8e.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/7b672690-539d-4ad1-9ab2-5e8ad8062f8e.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/7b672690-539d-4ad1-9ab2-5e8ad8062f8e.png",
       "AssetKind": "All",
@@ -1610,13 +1629,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\7b672690-539d-4ad1-9ab2-5e8ad8062f8e.png"
+      "OriginalItemSpec": "wwwroot/uploads/7b672690-539d-4ad1-9ab2-5e8ad8062f8e.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\7d252946-fbb1-4493-98a4-54fb8cc2bb7f.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/7d252946-fbb1-4493-98a4-54fb8cc2bb7f.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/7d252946-fbb1-4493-98a4-54fb8cc2bb7f.png",
       "AssetKind": "All",
@@ -1629,13 +1648,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\7d252946-fbb1-4493-98a4-54fb8cc2bb7f.png"
+      "OriginalItemSpec": "wwwroot/uploads/7d252946-fbb1-4493-98a4-54fb8cc2bb7f.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\7fe53e4e-1b71-4923-aa49-e8eca27deadd.jpeg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/7fe53e4e-1b71-4923-aa49-e8eca27deadd.jpeg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/7fe53e4e-1b71-4923-aa49-e8eca27deadd.jpeg",
       "AssetKind": "All",
@@ -1648,13 +1667,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\7fe53e4e-1b71-4923-aa49-e8eca27deadd.jpeg"
+      "OriginalItemSpec": "wwwroot/uploads/7fe53e4e-1b71-4923-aa49-e8eca27deadd.jpeg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\8732e740-d3d8-42f6-9a58-b27b32f1c53a.jpg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/8732e740-d3d8-42f6-9a58-b27b32f1c53a.jpg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/8732e740-d3d8-42f6-9a58-b27b32f1c53a.jpg",
       "AssetKind": "All",
@@ -1667,13 +1686,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\8732e740-d3d8-42f6-9a58-b27b32f1c53a.jpg"
+      "OriginalItemSpec": "wwwroot/uploads/8732e740-d3d8-42f6-9a58-b27b32f1c53a.jpg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\89ddbfed-c806-4ba2-818c-58279340b553.jpeg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/89ddbfed-c806-4ba2-818c-58279340b553.jpeg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/89ddbfed-c806-4ba2-818c-58279340b553.jpeg",
       "AssetKind": "All",
@@ -1686,13 +1705,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\89ddbfed-c806-4ba2-818c-58279340b553.jpeg"
+      "OriginalItemSpec": "wwwroot/uploads/89ddbfed-c806-4ba2-818c-58279340b553.jpeg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\8d76e11b-4268-47cc-8022-2127b953e274.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/8d76e11b-4268-47cc-8022-2127b953e274.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/8d76e11b-4268-47cc-8022-2127b953e274.png",
       "AssetKind": "All",
@@ -1705,13 +1724,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\8d76e11b-4268-47cc-8022-2127b953e274.png"
+      "OriginalItemSpec": "wwwroot/uploads/8d76e11b-4268-47cc-8022-2127b953e274.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\8de25d06-943d-464e-8b5a-4c39bbf731b0.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/8de25d06-943d-464e-8b5a-4c39bbf731b0.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/8de25d06-943d-464e-8b5a-4c39bbf731b0.png",
       "AssetKind": "All",
@@ -1724,13 +1743,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\8de25d06-943d-464e-8b5a-4c39bbf731b0.png"
+      "OriginalItemSpec": "wwwroot/uploads/8de25d06-943d-464e-8b5a-4c39bbf731b0.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\9a520ede-8a87-484a-aaeb-cba333e37a9a.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/9a520ede-8a87-484a-aaeb-cba333e37a9a.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/9a520ede-8a87-484a-aaeb-cba333e37a9a.png",
       "AssetKind": "All",
@@ -1743,13 +1762,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\9a520ede-8a87-484a-aaeb-cba333e37a9a.png"
+      "OriginalItemSpec": "wwwroot/uploads/9a520ede-8a87-484a-aaeb-cba333e37a9a.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\9d946e70-5cc1-44b9-8c3e-1f175b7722d9.jpg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/9d946e70-5cc1-44b9-8c3e-1f175b7722d9.jpg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/9d946e70-5cc1-44b9-8c3e-1f175b7722d9.jpg",
       "AssetKind": "All",
@@ -1762,13 +1781,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\9d946e70-5cc1-44b9-8c3e-1f175b7722d9.jpg"
+      "OriginalItemSpec": "wwwroot/uploads/9d946e70-5cc1-44b9-8c3e-1f175b7722d9.jpg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\a1505063-b24a-4e1a-937b-cddf5d0138b2.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/a1505063-b24a-4e1a-937b-cddf5d0138b2.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/a1505063-b24a-4e1a-937b-cddf5d0138b2.png",
       "AssetKind": "All",
@@ -1781,13 +1800,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\a1505063-b24a-4e1a-937b-cddf5d0138b2.png"
+      "OriginalItemSpec": "wwwroot/uploads/a1505063-b24a-4e1a-937b-cddf5d0138b2.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\a56c6ebb-d5e8-44b5-8e27-e777dbc3358b.jpg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/a56c6ebb-d5e8-44b5-8e27-e777dbc3358b.jpg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/a56c6ebb-d5e8-44b5-8e27-e777dbc3358b.jpg",
       "AssetKind": "All",
@@ -1800,13 +1819,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\a56c6ebb-d5e8-44b5-8e27-e777dbc3358b.jpg"
+      "OriginalItemSpec": "wwwroot/uploads/a56c6ebb-d5e8-44b5-8e27-e777dbc3358b.jpg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\b6d3c7cf-a812-4e1f-8964-6f6492d066f1.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/b6d3c7cf-a812-4e1f-8964-6f6492d066f1.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/b6d3c7cf-a812-4e1f-8964-6f6492d066f1.png",
       "AssetKind": "All",
@@ -1819,13 +1838,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\b6d3c7cf-a812-4e1f-8964-6f6492d066f1.png"
+      "OriginalItemSpec": "wwwroot/uploads/b6d3c7cf-a812-4e1f-8964-6f6492d066f1.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\c9a6df5d-61c1-4e11-92aa-a4f506c06268.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/c9a6df5d-61c1-4e11-92aa-a4f506c06268.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/c9a6df5d-61c1-4e11-92aa-a4f506c06268.png",
       "AssetKind": "All",
@@ -1838,13 +1857,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\c9a6df5d-61c1-4e11-92aa-a4f506c06268.png"
+      "OriginalItemSpec": "wwwroot/uploads/c9a6df5d-61c1-4e11-92aa-a4f506c06268.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\cb2d15d4-fbe2-4181-8455-1c182e9f96d2.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/cb2d15d4-fbe2-4181-8455-1c182e9f96d2.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/cb2d15d4-fbe2-4181-8455-1c182e9f96d2.png",
       "AssetKind": "All",
@@ -1857,13 +1876,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\cb2d15d4-fbe2-4181-8455-1c182e9f96d2.png"
+      "OriginalItemSpec": "wwwroot/uploads/cb2d15d4-fbe2-4181-8455-1c182e9f96d2.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\cb9154ce-7b47-4c39-bc6f-0352b995081b.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/cb9154ce-7b47-4c39-bc6f-0352b995081b.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/cb9154ce-7b47-4c39-bc6f-0352b995081b.png",
       "AssetKind": "All",
@@ -1876,13 +1895,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\cb9154ce-7b47-4c39-bc6f-0352b995081b.png"
+      "OriginalItemSpec": "wwwroot/uploads/cb9154ce-7b47-4c39-bc6f-0352b995081b.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\cc3b845f-9266-434d-a940-c507ab6a86de.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/cc3b845f-9266-434d-a940-c507ab6a86de.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/cc3b845f-9266-434d-a940-c507ab6a86de.png",
       "AssetKind": "All",
@@ -1895,13 +1914,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\cc3b845f-9266-434d-a940-c507ab6a86de.png"
+      "OriginalItemSpec": "wwwroot/uploads/cc3b845f-9266-434d-a940-c507ab6a86de.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\ceb9414d-6156-4004-a8ff-a1e898383969.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/ceb9414d-6156-4004-a8ff-a1e898383969.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/ceb9414d-6156-4004-a8ff-a1e898383969.png",
       "AssetKind": "All",
@@ -1914,13 +1933,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\ceb9414d-6156-4004-a8ff-a1e898383969.png"
+      "OriginalItemSpec": "wwwroot/uploads/ceb9414d-6156-4004-a8ff-a1e898383969.png"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\cf2c0ecd-a790-473e-a668-9d4cbfb72bc2.jpg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/cf2c0ecd-a790-473e-a668-9d4cbfb72bc2.jpg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/cf2c0ecd-a790-473e-a668-9d4cbfb72bc2.jpg",
       "AssetKind": "All",
@@ -1933,13 +1952,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\cf2c0ecd-a790-473e-a668-9d4cbfb72bc2.jpg"
+      "OriginalItemSpec": "wwwroot/uploads/cf2c0ecd-a790-473e-a668-9d4cbfb72bc2.jpg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\d6e1bc2c-c766-47bd-8c80-d151cb9884f1.jpg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/d6e1bc2c-c766-47bd-8c80-d151cb9884f1.jpg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/d6e1bc2c-c766-47bd-8c80-d151cb9884f1.jpg",
       "AssetKind": "All",
@@ -1952,13 +1971,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\d6e1bc2c-c766-47bd-8c80-d151cb9884f1.jpg"
+      "OriginalItemSpec": "wwwroot/uploads/d6e1bc2c-c766-47bd-8c80-d151cb9884f1.jpg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\e51533d0-4b55-4a1d-be2b-f90b437df9db.jpg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/e51533d0-4b55-4a1d-be2b-f90b437df9db.jpg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/e51533d0-4b55-4a1d-be2b-f90b437df9db.jpg",
       "AssetKind": "All",
@@ -1971,13 +1990,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\e51533d0-4b55-4a1d-be2b-f90b437df9db.jpg"
+      "OriginalItemSpec": "wwwroot/uploads/e51533d0-4b55-4a1d-be2b-f90b437df9db.jpg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\e87d6c8d-23df-4109-a829-a3bd4e88b8a0.jpg",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/e87d6c8d-23df-4109-a829-a3bd4e88b8a0.jpg",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/e87d6c8d-23df-4109-a829-a3bd4e88b8a0.jpg",
       "AssetKind": "All",
@@ -1990,13 +2009,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\e87d6c8d-23df-4109-a829-a3bd4e88b8a0.jpg"
+      "OriginalItemSpec": "wwwroot/uploads/e87d6c8d-23df-4109-a829-a3bd4e88b8a0.jpg"
     },
     {
-      "Identity": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\f692a43b-ef60-4179-98d3-3da196927e43.png",
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/f692a43b-ef60-4179-98d3-3da196927e43.png",
       "SourceId": "FinalLabWeb",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
       "BasePath": "_content/FinalLabWeb",
       "RelativePath": "uploads/f692a43b-ef60-4179-98d3-3da196927e43.png",
       "AssetKind": "All",
@@ -2009,7 +2028,26 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\f692a43b-ef60-4179-98d3-3da196927e43.png"
+      "OriginalItemSpec": "wwwroot/uploads/f692a43b-ef60-4179-98d3-3da196927e43.png"
+    },
+    {
+      "Identity": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/uploads/fd93d199-aad4-4653-9f85-8380d36954a6.png",
+      "SourceId": "FinalLabWeb",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/wwwroot/",
+      "BasePath": "_content/FinalLabWeb",
+      "RelativePath": "uploads/fd93d199-aad4-4653-9f85-8380d36954a6.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/uploads/fd93d199-aad4-4653-9f85-8380d36954a6.png"
     }
   ]
 }
