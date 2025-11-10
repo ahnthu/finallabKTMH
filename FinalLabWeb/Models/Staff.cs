@@ -19,12 +19,12 @@ namespace FinalLabWeb.Models
         [Required]
         [Display(Name = "Email")]
         [RegularExpression(@"^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$",
-            ErrorMessage = "Email không hợp lệ.")]
+            ErrorMessage = "Invalid Email")]
         public string Email { get; set; }
 
         [Required]
         [Display(Name = "Phone")]
-        [RegularExpression(@"^(?:\+84|0)(?:3|5|7|8|9)\d{8}$", ErrorMessage = "Số điện thoại không hợp lệ.")]
+        [RegularExpression(@"^(\+?\d{1,3}[\s-]?)?(\(?\d{2,4}\)?[\s-]?)?\d{3,4}[\s-]?\d{3,4}$", ErrorMessage = "Số điện thoại không hợp lệ.")]
         public string Phone { get; set; }
 
         [Required]

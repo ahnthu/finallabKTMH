@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/FinalLabWeb.csproj": {}
+    "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\FinalLabWeb.csproj": {}
   },
   "projects": {
-    "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/FinalLabWeb.csproj": {
+    "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\FinalLabWeb.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/FinalLabWeb.csproj",
+        "projectUniqueName": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\FinalLabWeb.csproj",
         "projectName": "FinalLabWeb",
-        "projectPath": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/FinalLabWeb.csproj",
-        "packagesPath": "/Users/anhthu/.nuget/packages/",
-        "outputPath": "/Users/anhthu/Desktop/finallabKTMH/FinalLabWeb/obj/",
+        "projectPath": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\FinalLabWeb.csproj",
+        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
+        "outputPath": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/Users/anhthu/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
@@ -61,7 +61,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.401/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

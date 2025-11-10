@@ -1,0 +1,437 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\FinalLabWeb.bundle.scp.css",
+      "PackagePath": "staticwebassets\\FinalLabWeb.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\038cdc25-608a-49b2-80ec-817c617e2c35.JPG",
+      "PackagePath": "staticwebassets\\uploads\\038cdc25-608a-49b2-80ec-817c617e2c35.JPG"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\084db1a7-50c5-438f-80dd-318bedd61186.jpg",
+      "PackagePath": "staticwebassets\\uploads\\084db1a7-50c5-438f-80dd-318bedd61186.jpg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\11709be5-7505-4b76-8708-68875be0d888.JPG",
+      "PackagePath": "staticwebassets\\uploads\\11709be5-7505-4b76-8708-68875be0d888.JPG"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\11c75062-5509-4f7e-9586-b4a86d1955ce.png",
+      "PackagePath": "staticwebassets\\uploads\\11c75062-5509-4f7e-9586-b4a86d1955ce.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\14717575-872a-48b6-bd79-5817171aa70f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\14717575-872a-48b6-bd79-5817171aa70f.jpg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\18761eb1-8111-4929-a58c-56119c476aec.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\18761eb1-8111-4929-a58c-56119c476aec.jpeg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\1d0d9531-0382-4e68-8c03-1a6021e26856.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\1d0d9531-0382-4e68-8c03-1a6021e26856.jpeg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\1e2d1cf7-c9d8-435d-9c2d-4d5974224bda.jpg",
+      "PackagePath": "staticwebassets\\uploads\\1e2d1cf7-c9d8-435d-9c2d-4d5974224bda.jpg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\31f25c1d-2e65-4431-b625-7635684abb07.jpg",
+      "PackagePath": "staticwebassets\\uploads\\31f25c1d-2e65-4431-b625-7635684abb07.jpg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\40282954-5d50-4325-89ca-a882a6063480.png",
+      "PackagePath": "staticwebassets\\uploads\\40282954-5d50-4325-89ca-a882a6063480.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\4e85a329-b20d-44ab-b4ff-903b9b3a8d92.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\4e85a329-b20d-44ab-b4ff-903b9b3a8d92.jpeg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\53867c68-6dac-47fb-a748-195746dbe9c8.jpg",
+      "PackagePath": "staticwebassets\\uploads\\53867c68-6dac-47fb-a748-195746dbe9c8.jpg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\558413a9-118e-434d-b3b6-4d1f9e97ba32.jpg",
+      "PackagePath": "staticwebassets\\uploads\\558413a9-118e-434d-b3b6-4d1f9e97ba32.jpg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\57a62f12-e068-4b5d-a52f-632800f44e68.png",
+      "PackagePath": "staticwebassets\\uploads\\57a62f12-e068-4b5d-a52f-632800f44e68.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\58d82a9f-320f-4fdc-9b22-2dc19ad5fcdc.jpg",
+      "PackagePath": "staticwebassets\\uploads\\58d82a9f-320f-4fdc-9b22-2dc19ad5fcdc.jpg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\614428ee-0fc0-4544-bde0-8e322aa49b5a.png",
+      "PackagePath": "staticwebassets\\uploads\\614428ee-0fc0-4544-bde0-8e322aa49b5a.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\654a8dfa-f575-457d-8e16-486c22ad909e.png",
+      "PackagePath": "staticwebassets\\uploads\\654a8dfa-f575-457d-8e16-486c22ad909e.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\6839e37b-08bd-47b1-ac49-7cc4208269c1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\6839e37b-08bd-47b1-ac49-7cc4208269c1.jpg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\697877d9-398c-49c7-8474-784f778845cd.png",
+      "PackagePath": "staticwebassets\\uploads\\697877d9-398c-49c7-8474-784f778845cd.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\704a72b9-20dd-49e2-b390-14d0715eea31.png",
+      "PackagePath": "staticwebassets\\uploads\\704a72b9-20dd-49e2-b390-14d0715eea31.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\7b2502aa-1f1f-4234-806c-7ec9bddabe24.png",
+      "PackagePath": "staticwebassets\\uploads\\7b2502aa-1f1f-4234-806c-7ec9bddabe24.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\7b672690-539d-4ad1-9ab2-5e8ad8062f8e.png",
+      "PackagePath": "staticwebassets\\uploads\\7b672690-539d-4ad1-9ab2-5e8ad8062f8e.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\7d252946-fbb1-4493-98a4-54fb8cc2bb7f.png",
+      "PackagePath": "staticwebassets\\uploads\\7d252946-fbb1-4493-98a4-54fb8cc2bb7f.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\7fe53e4e-1b71-4923-aa49-e8eca27deadd.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\7fe53e4e-1b71-4923-aa49-e8eca27deadd.jpeg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\8732e740-d3d8-42f6-9a58-b27b32f1c53a.jpg",
+      "PackagePath": "staticwebassets\\uploads\\8732e740-d3d8-42f6-9a58-b27b32f1c53a.jpg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\89ddbfed-c806-4ba2-818c-58279340b553.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\89ddbfed-c806-4ba2-818c-58279340b553.jpeg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\8d76e11b-4268-47cc-8022-2127b953e274.png",
+      "PackagePath": "staticwebassets\\uploads\\8d76e11b-4268-47cc-8022-2127b953e274.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\8de25d06-943d-464e-8b5a-4c39bbf731b0.png",
+      "PackagePath": "staticwebassets\\uploads\\8de25d06-943d-464e-8b5a-4c39bbf731b0.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\9a520ede-8a87-484a-aaeb-cba333e37a9a.png",
+      "PackagePath": "staticwebassets\\uploads\\9a520ede-8a87-484a-aaeb-cba333e37a9a.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\9d946e70-5cc1-44b9-8c3e-1f175b7722d9.jpg",
+      "PackagePath": "staticwebassets\\uploads\\9d946e70-5cc1-44b9-8c3e-1f175b7722d9.jpg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\a1505063-b24a-4e1a-937b-cddf5d0138b2.png",
+      "PackagePath": "staticwebassets\\uploads\\a1505063-b24a-4e1a-937b-cddf5d0138b2.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\a56c6ebb-d5e8-44b5-8e27-e777dbc3358b.jpg",
+      "PackagePath": "staticwebassets\\uploads\\a56c6ebb-d5e8-44b5-8e27-e777dbc3358b.jpg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\b6d3c7cf-a812-4e1f-8964-6f6492d066f1.png",
+      "PackagePath": "staticwebassets\\uploads\\b6d3c7cf-a812-4e1f-8964-6f6492d066f1.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\c9a6df5d-61c1-4e11-92aa-a4f506c06268.png",
+      "PackagePath": "staticwebassets\\uploads\\c9a6df5d-61c1-4e11-92aa-a4f506c06268.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\cb2d15d4-fbe2-4181-8455-1c182e9f96d2.png",
+      "PackagePath": "staticwebassets\\uploads\\cb2d15d4-fbe2-4181-8455-1c182e9f96d2.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\cb9154ce-7b47-4c39-bc6f-0352b995081b.png",
+      "PackagePath": "staticwebassets\\uploads\\cb9154ce-7b47-4c39-bc6f-0352b995081b.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\cc3b845f-9266-434d-a940-c507ab6a86de.png",
+      "PackagePath": "staticwebassets\\uploads\\cc3b845f-9266-434d-a940-c507ab6a86de.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\ceb9414d-6156-4004-a8ff-a1e898383969.png",
+      "PackagePath": "staticwebassets\\uploads\\ceb9414d-6156-4004-a8ff-a1e898383969.png"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\cf2c0ecd-a790-473e-a668-9d4cbfb72bc2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\cf2c0ecd-a790-473e-a668-9d4cbfb72bc2.jpg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\d6e1bc2c-c766-47bd-8c80-d151cb9884f1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\d6e1bc2c-c766-47bd-8c80-d151cb9884f1.jpg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\e51533d0-4b55-4a1d-be2b-f90b437df9db.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e51533d0-4b55-4a1d-be2b-f90b437df9db.jpg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\e87d6c8d-23df-4109-a829-a3bd4e88b8a0.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e87d6c8d-23df-4109-a829-a3bd4e88b8a0.jpg"
+    },
+    {
+      "Id": "D:\\Project\\KiemChungMoHinh\\finallabKTMH\\FinalLabWeb\\wwwroot\\uploads\\f692a43b-ef60-4179-98d3-3da196927e43.png",
+      "PackagePath": "staticwebassets\\uploads\\f692a43b-ef60-4179-98d3-3da196927e43.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.FinalLabWeb.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.FinalLabWeb.props",
+      "PackagePath": "build\\FinalLabWeb.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.FinalLabWeb.props",
+      "PackagePath": "buildMultiTargeting\\FinalLabWeb.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.FinalLabWeb.props",
+      "PackagePath": "buildTransitive\\FinalLabWeb.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

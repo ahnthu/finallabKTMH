@@ -1,0 +1,1828 @@
+├── FinalChecker
+│  ├── bin
+│  │  └── Debug
+│  │    └── net8.0
+│  ├── FinalChecker.csproj
+│  ├── obj
+│  │  ├── Debug
+│  │  │  └── net8.0
+│  │  │    ├── .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+│  │  │    ├── FinalChecker.AssemblyInfo.cs
+│  │  │    ├── FinalChecker.AssemblyInfoInputs.cache
+│  │  │    ├── FinalChecker.assets.cache
+│  │  │    ├── FinalChecker.csproj.AssemblyReference.cache
+│  │  │    ├── FinalChecker.csproj.FileListAbsolute.txt
+│  │  │    ├── FinalChecker.GeneratedMSBuildEditorConfig.editorconfig
+│  │  │    ├── FinalChecker.GlobalUsings.g.cs
+│  │  │    ├── ref
+│  │  │    └── refint
+│  │  ├── FinalChecker.csproj.nuget.dgspec.json
+│  │  ├── FinalChecker.csproj.nuget.g.props
+│  │  ├── FinalChecker.csproj.nuget.g.targets
+│  │  ├── project.assets.json
+│  │  └── project.nuget.cache
+│  ├── StaffControllerTests.cs
+│  ├── StaffServiceTests.cs
+│  └── UnitTest1.cs
+├── FinalLab.sln
+└── FinalLabWeb
+  ├── appsettings.Development.json
+  ├── appsettings.json
+  ├── bin
+  │  └── Debug
+  │    └── net8.0
+  │      ├── FinalLabWeb.dll
+  │      └── FinalLabWeb.exe
+  ├── Controllers
+  │  ├── HomeController.cs
+  │  └── StaffsController.cs
+  ├── FinalLabWeb.csproj
+  ├── Models
+  │  ├── ErrorViewModel.cs
+  │  └── Staff.cs
+  ├── obj
+  │  ├── Debug
+  │  │  └── net8.0
+  │  │    ├── .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+  │  │    ├── apphost
+  │  │    ├── FinalLabWeb.AssemblyInfo.cs
+  │  │    ├── FinalLabWeb.AssemblyInfoInputs.cache
+  │  │    ├── FinalLabWeb.assets.cache
+  │  │    ├── FinalLabWeb.csproj.FileListAbsolute.txt
+  │  │    ├── FinalLabWeb.GeneratedMSBuildEditorConfig.editorconfig
+  │  │    ├── FinalLabWeb.GlobalUsings.g.cs
+  │  │    ├── FinalLabWeb.RazorAssemblyInfo.cache
+  │  │    ├── FinalLabWeb.RazorAssemblyInfo.cs
+  │  │    ├── ref
+  │  │    └── refint
+  │  ├── FinalLabWeb.csproj.nuget.dgspec.json
+  │  ├── FinalLabWeb.csproj.nuget.g.props
+  │  ├── FinalLabWeb.csproj.nuget.g.targets
+  │  ├── project.assets.json
+  │  └── project.nuget.cache
+  ├── Program.cs
+  ├── Properties
+  │  └── launchSettings.json
+  ├── Repositories
+  │  ├── InMemoryStaffRepository.cs
+  │  └── IStaffRepository.cs
+  ├── Services
+  │  ├── IStaffService.cs
+  │  └── StaffService.cs
+  ├── Views
+  │  ├── _ViewImports.cshtml
+  │  ├── _ViewStart.cshtml
+  │  ├── Home
+  │  │  ├── Index.cshtml
+  │  │  └── Privacy.cshtml
+  │  ├── Shared
+  │  │  ├── _Layout.cshtml
+  │  │  ├── _Layout.cshtml.css
+  │  │  ├── _ValidationScriptsPartial.cshtml
+  │  │  └── Error.cshtml
+  │  └── Staffs
+  │    ├── Create.cshtml
+  │    ├── Delete.cshtml
+  │    ├── Details.cshtml
+  │    ├── Edit.cshtml
+  │    └── Index.cshtml
+  └── wwwroot
+    ├── css
+    │  └── site.css
+    ├── favicon.ico
+    ├── js
+    │  └── site.js
+    ├── lib
+    │  ├── bootstrap
+    │  │  ├── dist
+    │  │  │  ├── css
+    │  │  │  │  ├── bootstrap-grid.css
+    │  │  │  │  ├── bootstrap-grid.css.map
+    │  │  │  │  ├── bootstrap-grid.min.css
+    │  │  │  │  ├── bootstrap-grid.min.css.map
+    │  │  │  │  ├── bootstrap-grid.rtl.css
+    │  │  │  │  ├── bootstrap-grid.rtl.css.map
+    │  │  │  │  ├── bootstrap-grid.rtl.min.css
+    │  │  │  │  ├── bootstrap-grid.rtl.min.css.map
+    │  │  │  │  ├── bootstrap-reboot.css
+    │  │  │  │  ├── bootstrap-reboot.css.map
+    │  │  │  │  ├── bootstrap-reboot.min.css
+    │  │  │  │  ├── bootstrap-reboot.min.css.map
+    │  │  │  │  ├── bootstrap-reboot.rtl.css
+    │  │  │  │  ├── bootstrap-reboot.rtl.css.map
+    │  │  │  │  ├── bootstrap-reboot.rtl.min.css
+    │  │  │  │  ├── bootstrap-reboot.rtl.min.css.map
+    │  │  │  │  ├── bootstrap-utilities.css
+    │  │  │  │  ├── bootstrap-utilities.css.map
+    │  │  │  │  ├── bootstrap-utilities.min.css
+    │  │  │  │  ├── bootstrap-utilities.min.css.map
+    │  │  │  │  ├── bootstrap-utilities.rtl.css
+    │  │  │  │  ├── bootstrap-utilities.rtl.css.map
+    │  │  │  │  ├── bootstrap-utilities.rtl.min.css
+    │  │  │  │  ├── bootstrap-utilities.rtl.min.css.map
+    │  │  │  │  ├── bootstrap.css
+    │  │  │  │  ├── bootstrap.css.map
+    │  │  │  │  ├── bootstrap.min.css
+    │  │  │  │  ├── bootstrap.min.css.map
+    │  │  │  │  ├── bootstrap.rtl.css
+    │  │  │  │  ├── bootstrap.rtl.css.map
+    │  │  │  │  ├── bootstrap.rtl.min.css
+    │  │  │  │  └── bootstrap.rtl.min.css.map
+    │  │  │  └── js
+    │  │  │    ├── bootstrap.bundle.js
+    │  │  │    ├── bootstrap.bundle.js.map
+    │  │  │    ├── bootstrap.bundle.min.js
+    │  │  │    ├── bootstrap.bundle.min.js.map
+    │  │  │    ├── bootstrap.esm.js
+    │  │  │    ├── bootstrap.esm.js.map
+    │  │  │    ├── bootstrap.esm.min.js
+    │  │  │    ├── bootstrap.esm.min.js.map
+    │  │  │    ├── bootstrap.js
+    │  │  │    ├── bootstrap.js.map
+    │  │  │    ├── bootstrap.min.js
+    │  │  │    └── bootstrap.min.js.map
+    │  │  └── LICENSE
+    │  ├── jquery
+    │  │  ├── dist
+    │  │  │  ├── jquery.js
+    │  │  │  ├── jquery.min.js
+    │  │  │  └── jquery.min.map
+    │  │  └── LICENSE.txt
+    │  ├── jquery-validation
+    │  │  ├── dist
+    │  │  │  ├── additional-methods.js
+    │  │  │  ├── additional-methods.min.js
+    │  │  │  ├── jquery.validate.js
+    │  │  │  └── jquery.validate.min.js
+    │  │  └── LICENSE.md
+    │  └── jquery-validation-unobtrusive
+    │    ├── jquery.validate.unobtrusive.js
+    │    ├── jquery.validate.unobtrusive.min.js
+    │    └── LICENSE.txt
+    └── uploads
+      ├── 038cdc25-608a-49b2-80ec-817c617e2c35.JPG
+      ├── 084db1a7-50c5-438f-80dd-318bedd61186.jpg
+      ├── 11709be5-7505-4b76-8708-68875be0d888.JPG
+      ├── 14717575-872a-48b6-bd79-5817171aa70f.jpg
+      ├── 18761eb1-8111-4929-a58c-56119c476aec.jpeg
+      ├── 1d0d9531-0382-4e68-8c03-1a6021e26856.jpeg
+      ├── 1e2d1cf7-c9d8-435d-9c2d-4d5974224bda.jpg
+      ├── 31f25c1d-2e65-4431-b625-7635684abb07.jpg
+      ├── 4e85a329-b20d-44ab-b4ff-903b9b3a8d92.jpeg
+      ├── 53867c68-6dac-47fb-a748-195746dbe9c8.jpg
+      ├── 558413a9-118e-434d-b3b6-4d1f9e97ba32.jpg
+      ├── 58d82a9f-320f-4fdc-9b22-2dc19ad5fcdc.jpg
+      ├── 6839e37b-08bd-47b1-ac49-7cc4208269c1.jpg
+      ├── 704a72b9-20dd-49e2-b390-14d0715eea31.png
+      ├── 7fe53e4e-1b71-4923-aa49-e8eca27deadd.jpeg
+      ├── 8732e740-d3d8-42f6-9a58-b27b32f1c53a.jpg
+      ├── 89ddbfed-c806-4ba2-818c-58279340b553.jpeg
+      ├── 8d76e11b-4268-47cc-8022-2127b953e274.png
+      ├── 9d946e70-5cc1-44b9-8c3e-1f175b7722d9.jpg
+      ├── a56c6ebb-d5e8-44b5-8e27-e777dbc3358b.jpg
+      ├── b6d3c7cf-a812-4e1f-8964-6f6492d066f1.png
+      ├── cf2c0ecd-a790-473e-a668-9d4cbfb72bc2.jpg
+      ├── d6e1bc2c-c766-47bd-8c80-d151cb9884f1.jpg
+      ├── e51533d0-4b55-4a1d-be2b-f90b437df9db.jpg
+      └── e87d6c8d-23df-4109-a829-a3bd4e88b8a0.jpg
+
+Folder Structure:
+FinalChecker/StaffControllerTests.cs
+FinalChecker/StaffServiceTests.cs
+FinalLabWeb/Controllers/HomeController.cs
+FinalLabWeb/Controllers/StaffsController.cs
+FinalLabWeb/Models/Staff.cs
+FinalLabWeb/Repositories/InMemoryStaffRepository.cs
+FinalLabWeb/Repositories/IStaffRepository.cs
+FinalLabWeb/Services/IStaffService.cs
+FinalLabWeb/Services/StaffService.cs
+FinalLabWeb/Views/Home/Index.cshtml
+FinalLabWeb/Views/Home/Privacy.cshtml
+FinalLabWeb/Views/Shared/_Layout.cshtml
+FinalLabWeb/Views/Shared/_Layout.cshtml.css
+FinalLabWeb/Views/Shared/_ValidationScriptsPartial.cshtml
+FinalLabWeb/Views/Shared/Error.cshtml
+FinalLabWeb/Views/Staffs/Create.cshtml
+FinalLabWeb/Views/Staffs/Delete.cshtml
+FinalLabWeb/Views/Staffs/Details.cshtml
+FinalLabWeb/Views/Staffs/Edit.cshtml
+FinalLabWeb/Views/Staffs/Index.cshtml
+FinalLabWeb/Views/_ViewImports.cshtml
+FinalLabWeb/Views/_ViewStart.cshtml
+FinalLabWeb/Program.cs
+
+File: FinalChecker/StaffControllerTests.cs
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Net;
+using System.Net.Http;
+using System.Net.Http.Headers;
+using System.Text.RegularExpressions;
+using System.Threading.Tasks;
+using FinalLabWeb.Models;
+using FinalLabWeb.Repositories;
+using FinalLabWeb.Services;
+using FluentAssertions;
+using Microsoft.AspNetCore.Mvc.Testing;
+using Microsoft.Extensions.DependencyInjection;
+using Xunit;
+
+public class StaffControllerTests : IClassFixture<WebApplicationFactory<Program>>
+{
+    private readonly WebApplicationFactory<Program> _factory;
+
+    public StaffControllerTests(WebApplicationFactory<Program> factory)
+    {
+        _factory = factory;
+    }
+
+    // Tạo factory cô lập repo cho từng test (tránh share state do AddSingleton)
+    private WebApplicationFactory<Program> CreateIsolatedFactory()
+    {
+        return _factory.WithWebHostBuilder(builder =>
+        {
+            builder.ConfigureServices(services =>
+            {
+                var descriptors = services.Where(d => d.ServiceType == typeof(IStaffRepository)).ToList();
+                foreach (var d in descriptors) services.Remove(d);
+                services.AddSingleton<IStaffRepository, InMemoryStaffRepository>();
+            });
+        });
+    }
+
+    [Fact]
+    public async Task Index_Should_Return_Ok_And_Html_Contains_Table()
+    {
+        var isolated = CreateIsolatedFactory();
+        var client = isolated.CreateClient();
+
+        var res = await client.GetAsync("/Staffs");
+        res.StatusCode.Should().Be(HttpStatusCode.OK);
+
+        var html = await res.Content.ReadAsStringAsync();
+        html.Should().Contain("<table");
+        html.Should().Contain("Create New Staff");
+    }
+
+    [Fact]
+    public async Task Details_Should_Return_200_For_Existing_And_404_For_Unknown()
+    {
+        var isolated = CreateIsolatedFactory();
+        var client = isolated.CreateClient();
+
+        // 404 cho id không tồn tại
+        var notFound = await client.GetAsync($"/Staffs/Details/{Guid.NewGuid()}");
+        notFound.StatusCode.Should().Be(HttpStatusCode.NotFound);
+
+        // Seed 1 staff và test 200
+        Staff s;
+        using (var scope = isolated.Services.CreateScope())
+        {
+            var svc = scope.ServiceProvider.GetRequiredService<IStaffService>();
+            s = new Staff
+            {
+                StaffId = "DT" + Guid.NewGuid().ToString("N")[..5],
+                Name = "Detail User",
+                Email = "detail@example.com",
+                Phone = "0912345678",
+                StartDate = new DateTime(2022, 1, 1)
+            };
+            svc.Create(s);
+        }
+
+        var ok = await client.GetAsync($"/Staffs/Details/{s.Id}");
+        ok.StatusCode.Should().Be(HttpStatusCode.OK);
+        var html = await ok.Content.ReadAsStringAsync();
+        html.Should().Contain("Detail User");
+        html.Should().Contain("detail@example.com");
+    }
+
+    [Fact]
+    public async Task Create_Post_Valid_With_File_Should_Redirect_And_Show_In_Index()
+    {
+        var isolated = CreateIsolatedFactory();
+        var client = isolated.CreateClient(new WebApplicationFactoryClientOptions { AllowAutoRedirect = false });
+
+        // Lấy anti-forgery token
+        var token = await GetAntiforgeryTokenAsync(client, "/Staffs/Create");
+
+        var form = new MultipartFormDataContent();
+        form.Add(new StringContent(token), "__RequestVerificationToken");
+        var newId = "NV" + Guid.NewGuid().ToString("N")[..5];
+        form.Add(new StringContent(newId), "StaffId");
+        form.Add(new StringContent("Tester"), "Name");
+        form.Add(new StringContent("tester@example.com"), "Email");
+        form.Add(new StringContent("0912345678"), "Phone");
+        form.Add(new StringContent("2023-01-02"), "StartDate");
+
+        var img = new ByteArrayContent(new byte[] { 1, 2, 3, 4 });
+        img.Headers.ContentType = new MediaTypeHeaderValue("image/png");
+        form.Add(img, "photo", "fake.png");
+
+        var res = await client.PostAsync("/Staffs/Create", form);
+        res.StatusCode.Should().Be(HttpStatusCode.Redirect);
+
+        // Kiểm tra Index hiển thị bản ghi mới
+        var follow = isolated.CreateClient();
+        var index = await follow.GetStringAsync("/Staffs");
+        index.Should().Contain("Tester");
+        index.Should().Contain("tester@example.com");
+    }
+
+    [Fact]
+    public async Task Create_Post_InvalidEmail_Should_Return_View_With_Error()
+    {
+        var isolated = CreateIsolatedFactory();
+        var client = isolated.CreateClient(new WebApplicationFactoryClientOptions { AllowAutoRedirect = false });
+
+        var token = await GetAntiforgeryTokenAsync(client, "/Staffs/Create");
+
+        // Dùng multipart + gửi kèm 1 file ảnh giả để tránh lỗi "photo required"
+        var form = new MultipartFormDataContent();
+        form.Add(new StringContent(token), "__RequestVerificationToken");
+        form.Add(new StringContent("NVBAD"), "StaffId");
+        form.Add(new StringContent("Bad Email"), "Name");
+        form.Add(new StringContent("bad@"), "Email"); // sai regex
+        form.Add(new StringContent("0912345678"), "Phone");
+        form.Add(new StringContent("2023-01-02"), "StartDate");
+
+        var img = new ByteArrayContent(new byte[] { 1, 2, 3 });
+        img.Headers.ContentType = new MediaTypeHeaderValue("image/png");
+        form.Add(img, "photo", "fake.png");
+
+        var res = await client.PostAsync("/Staffs/Create", form);
+        res.StatusCode.Should().Be(HttpStatusCode.OK); // trả lại View vì email sai
+
+        var html = await res.Content.ReadAsStringAsync();
+        // Decode để so sánh đúng dấu tiếng Việt
+        var decoded = System.Net.WebUtility.HtmlDecode(html);
+        decoded.Should().Contain("Email không hợp lệ.");
+    }
+
+    [Fact]
+    public async Task Create_Post_DuplicateStaffId_Should_Return_View_With_Error()
+    {
+        var isolated = CreateIsolatedFactory();
+        var client = isolated.CreateClient(new WebApplicationFactoryClientOptions { AllowAutoRedirect = false });
+
+        // Seed 1 staff có StaffId trùng
+        using (var scope = isolated.Services.CreateScope())
+        {
+            var svc = scope.ServiceProvider.GetRequiredService<IStaffService>();
+            svc.Create(new Staff
+            {
+                StaffId = "DUP001",
+                Name = "Dup1",
+                Email = "dup1@example.com",
+                Phone = "0912345678",
+                StartDate = new DateTime(2022, 1, 1)
+            });
+        }
+
+        var token = await GetAntiforgeryTokenAsync(client, "/Staffs/Create");
+
+        // Gửi multipart + file ảnh để ModelState.IsValid = true và đi vào service
+        var form = new MultipartFormDataContent();
+        form.Add(new StringContent(token), "__RequestVerificationToken");
+        form.Add(new StringContent("DUP001"), "StaffId"); // trùng
+        form.Add(new StringContent("Dup2"), "Name");
+        form.Add(new StringContent("dup2@example.com"), "Email");
+        form.Add(new StringContent("0912345679"), "Phone");
+        form.Add(new StringContent("2023-01-02"), "StartDate");
+
+        var img = new ByteArrayContent(new byte[] { 5, 6, 7 });
+        img.Headers.ContentType = new MediaTypeHeaderValue("image/png");
+        form.Add(img, "photo", "fake.png");
+
+        var res = await client.PostAsync("/Staffs/Create", form);
+        res.StatusCode.Should().Be(HttpStatusCode.OK); // trả lại View vì StaffId trùng
+
+        var html = await res.Content.ReadAsStringAsync();
+        // Thông điệp từ service (ASCII) không cần decode, nhưng decode cũng không sao
+        var decoded = System.Net.WebUtility.HtmlDecode(html);
+        decoded.Should().Contain("StaffId must be unique.");
+    }
+
+    [Fact]
+    public async Task Edit_Post_Should_Update_Staff()
+    {
+        var isolated = CreateIsolatedFactory();
+        var client = isolated.CreateClient(new WebApplicationFactoryClientOptions { AllowAutoRedirect = false });
+
+        // Seed 1 staff
+        Staff s;
+        using (var scope = isolated.Services.CreateScope())
+        {
+            var svc = scope.ServiceProvider.GetRequiredService<IStaffService>();
+            s = new Staff
+            {
+                StaffId = "ED" + Guid.NewGuid().ToString("N")[..6],
+                Name = "Old",
+                Email = "old@example.com",
+                Phone = "0912345678",
+                StartDate = new DateTime(2022, 1, 1)
+            };
+            svc.Create(s);
+        }
+
+        var token = await GetAntiforgeryTokenAsync(client, $"/Staffs/Edit/{s.Id}");
+
+        var form = new Dictionary<string, string>
+        {
+            ["__RequestVerificationToken"] = token,
+            ["Id"] = s.Id.ToString(),
+            ["StaffId"] = s.StaffId,
+            ["Name"] = "New Name",
+            ["Email"] = "new@example.com",
+            ["Phone"] = "0912345679",
+            ["StartDate"] = "2023-01-02"
+        };
+
+        var res = await client.PostAsync($"/Staffs/Edit/{s.Id}", new FormUrlEncodedContent(form));
+        res.StatusCode.Should().Be(HttpStatusCode.Redirect);
+
+        using var scope2 = isolated.Services.CreateScope();
+        var svc2 = scope2.ServiceProvider.GetRequiredService<IStaffService>();
+        var after = svc2.GetById(s.Id);
+
+        after.Name.Should().Be("New Name");
+        after.Email.Should().Be("new@example.com");
+        after.Phone.Should().Be("0912345679");
+        after.StartDate.ToString("yyyy-MM-dd").Should().Be("2023-01-02");
+    }
+
+    [Fact]
+    public async Task Edit_Post_Without_New_Photo_Should_Keep_Old_Photo()
+    {
+        var isolated = CreateIsolatedFactory();
+        var client = isolated.CreateClient(new WebApplicationFactoryClientOptions { AllowAutoRedirect = false });
+
+        // Seed có sẵn ảnh
+        Staff s;
+        using (var scope = isolated.Services.CreateScope())
+        {
+            var svc = scope.ServiceProvider.GetRequiredService<IStaffService>();
+            s = new Staff
+            {
+                StaffId = "PH" + Guid.NewGuid().ToString("N")[..5],
+                Name = "Photo User",
+                Email = "photo@example.com",
+                Phone = "0912345678",
+                StartDate = new DateTime(2022, 1, 1),
+                PhotoFileName = "/uploads/seed.png"
+            };
+            svc.Create(s);
+        }
+
+        var token = await GetAntiforgeryTokenAsync(client, $"/Staffs/Edit/{s.Id}");
+
+        // POST không gửi file "photo" -> giữ ảnh cũ
+        var form = new Dictionary<string, string>
+        {
+            ["__RequestVerificationToken"] = token,
+            ["Id"] = s.Id.ToString(),
+            ["StaffId"] = s.StaffId,
+            ["Name"] = "Photo User Updated",
+            ["Email"] = "photo2@example.com",
+            ["Phone"] = "0912345679",
+            ["StartDate"] = "2023-02-02"
+        };
+
+        var res = await client.PostAsync($"/Staffs/Edit/{s.Id}", new FormUrlEncodedContent(form));
+        res.StatusCode.Should().Be(HttpStatusCode.Redirect);
+
+        using var scope2 = isolated.Services.CreateScope();
+        var svc2 = scope2.ServiceProvider.GetRequiredService<IStaffService>();
+        var after = svc2.GetById(s.Id);
+
+        after.PhotoFileName.Should().Be("/uploads/seed.png");
+        after.Name.Should().Be("Photo User Updated");
+        after.Email.Should().Be("photo2@example.com");
+    }
+
+    [Fact]
+    public async Task Delete_Post_Should_Remove_Staff()
+    {
+        var isolated = CreateIsolatedFactory();
+        var client = isolated.CreateClient(new WebApplicationFactoryClientOptions { AllowAutoRedirect = false });
+
+        Staff s;
+        using (var scope = isolated.Services.CreateScope())
+        {
+            var svc = scope.ServiceProvider.GetRequiredService<IStaffService>();
+            s = new Staff
+            {
+                StaffId = "DL" + Guid.NewGuid().ToString("N")[..6],
+                Name = "Del",
+                Email = "del@example.com",
+                Phone = "0912345678",
+                StartDate = new DateTime(2022, 1, 1)
+            };
+            svc.Create(s);
+        }
+
+        var token = await GetAntiforgeryTokenAsync(client, $"/Staffs/Delete/{s.Id}");
+
+        var form = new Dictionary<string, string>
+        {
+            ["__RequestVerificationToken"] = token,
+            ["Id"] = s.Id.ToString()
+        };
+
+        var res = await client.PostAsync($"/Staffs/Delete/{s.Id}", new FormUrlEncodedContent(form));
+        res.StatusCode.Should().Be(HttpStatusCode.Redirect);
+
+        using var scope2 = isolated.Services.CreateScope();
+        var svc2 = scope2.ServiceProvider.GetRequiredService<IStaffService>();
+        svc2.GetById(s.Id).Should().BeNull();
+    }
+
+    [Fact]
+    public async Task Post_Without_AntiForgery_Should_Be_400()
+    {
+        var isolated = CreateIsolatedFactory();
+        var client = isolated.CreateClient(new WebApplicationFactoryClientOptions { AllowAutoRedirect = false });
+
+        var form = new Dictionary<string, string>
+        {
+            // thiếu __RequestVerificationToken
+            ["StaffId"] = "NVSX",
+            ["Name"] = "X",
+            ["Email"] = "x@example.com",
+            ["Phone"] = "0912345678",
+            ["StartDate"] = "2023-01-02"
+        };
+
+        var res = await client.PostAsync("/Staffs/Create", new FormUrlEncodedContent(form));
+        res.StatusCode.Should().Be(HttpStatusCode.BadRequest);
+    }
+
+    private static async Task<string> GetAntiforgeryTokenAsync(HttpClient client, string getUrl)
+    {
+        var getRes = await client.GetAsync(getUrl);
+        getRes.EnsureSuccessStatusCode();
+
+        var html = await getRes.Content.ReadAsStringAsync();
+        var match = Regex.Match(html, @"name=""__RequestVerificationToken""[^>]*value=""([^""]+)""");
+        match.Success.Should().BeTrue("Anti-forgery token not found.");
+        return match.Groups[1].Value;
+    }
+}
+
+File: FinalChecker/StaffServiceTests.cs
+
+using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using FluentAssertions;
+using FinalLabWeb.Models;
+using FinalLabWeb.Repositories;
+using FinalLabWeb.Services;
+using Xunit;
+
+public class StaffServiceTests
+{
+    [Fact]
+    public void Create_DuplicateStaffId_Throws()
+    {
+        var repo = new InMemoryStaffRepository();
+        var service = new StaffService(repo);
+
+        service.Create(new Staff
+        {
+            StaffId = "NVX",
+            Name = "A",
+            Email = "a@b.com",
+            Phone = "0912345678",
+            StartDate = new DateTime(2022, 1, 1)
+        });
+
+        var newStaff = new Staff
+        {
+            StaffId = "NVX", // trùng
+            Name = "B",
+            Email = "b@b.com",
+            Phone = "0912345679",
+            StartDate = new DateTime(2022, 1, 2)
+        };
+
+        Action act = () => service.Create(newStaff);
+
+        act.Should().Throw<ArgumentException>();
+        // Nếu muốn khóa chặt message:
+        // act.Should().Throw<ArgumentException>().WithMessage("StaffId must be unique.");
+    }
+
+    [Fact]
+    public void GetAll_ReturnsItems()
+    {
+        var repo = new InMemoryStaffRepository();
+        var service = new StaffService(repo);
+
+        service.Create(new Staff
+        {
+            StaffId = "NVZ",
+            Name = "Seed",
+            Email = "seed@example.com",
+            Phone = "0912345678",
+            StartDate = new DateTime(2022, 1, 1)
+        });
+
+        var list = service.GetAll();
+        list.Should().NotBeEmpty();
+    }
+
+    [Fact]
+    public void GetById_Should_Return_Correct_Item()
+    {
+        var repo = new InMemoryStaffRepository();
+        var service = new StaffService(repo);
+
+        var s = new Staff
+        {
+            StaffId = "NVGET",
+            Name = "Get Me",
+            Email = "get@example.com",
+            Phone = "0912345678",
+            StartDate = new DateTime(2022, 1, 1)
+        };
+        service.Create(s);
+
+        var found = service.GetById(s.Id);
+        found.Should().NotBeNull();
+        found!.StaffId.Should().Be("NVGET");
+        found.Name.Should().Be("Get Me");
+    }
+
+    [Fact]
+    public void Update_Existing_ShouldChangeFields()
+    {
+        var repo = new InMemoryStaffRepository();
+        var service = new StaffService(repo);
+
+        var s = new Staff
+        {
+            StaffId = "NV100",
+            Name = "Old",
+            Email = "old@example.com",
+            Phone = "0912345678",
+            StartDate = new DateTime(2022, 1, 1)
+        };
+        service.Create(s);
+
+        var updated = new Staff
+        {
+            Id = s.Id,
+            StaffId = "NV100",
+            Name = "New",
+            Email = "new@example.com",
+            Phone = "0912345679",
+            StartDate = new DateTime(2023, 1, 1)
+        };
+
+        service.Update(updated);
+
+        var after = service.GetById(s.Id);
+        after.Name.Should().Be("New");
+        after.Email.Should().Be("new@example.com");
+        after.Phone.Should().Be("0912345679");
+        after.StartDate.Should().Be(new DateTime(2023, 1, 1));
+    }
+
+    [Fact]
+    public void Update_NonExisting_ShouldThrow()
+    {
+        var repo = new InMemoryStaffRepository();
+        var service = new StaffService(repo);
+
+        var ghost = new Staff
+        {
+            Id = Guid.NewGuid(),
+            StaffId = "NV999",
+            Name = "Ghost",
+            Email = "ghost@example.com",
+            Phone = "0912345678",
+            StartDate = new DateTime(2022, 1, 1)
+        };
+
+        Action act = () => service.Update(ghost);
+
+        act.Should().Throw<ArgumentException>();
+    }
+
+    [Fact]
+    public void Delete_Existing_ShouldRemove()
+    {
+        var repo = new InMemoryStaffRepository();
+        var service = new StaffService(repo);
+
+        var s = new Staff
+        {
+            StaffId = "NVDEL",
+            Name = "Del",
+            Email = "del@example.com",
+            Phone = "0912345678",
+            StartDate = new DateTime(2022, 1, 1)
+        };
+        service.Create(s);
+
+        service.Delete(s.Id);
+
+        service.GetById(s.Id).Should().BeNull();
+    }
+
+    [Theory]
+    [InlineData("good@example.com", true)]
+    [InlineData("bad@", false)]
+    [InlineData("bad@domain", false)]
+    [InlineData("a+b@domain.co", true)]
+    public void Email_DataAnnotation_ShouldValidate(string email, bool valid)
+    {
+        var model = new Staff
+        {
+            StaffId = "NVA",
+            Name = "A",
+            Email = email,
+            Phone = "0912345678",
+            StartDate = DateTime.Today
+        };
+        var results = new List<ValidationResult>();
+        var ctx = new ValidationContext(model);
+        var ok = Validator.TryValidateObject(model, ctx, results, validateAllProperties: true);
+
+        ok.Should().Be(valid);
+    }
+
+    [Theory]
+    [InlineData("0912345678", true)]
+    [InlineData("+84912345678", true)]
+    [InlineData("0123456789", false)]   // đầu 01 không thuộc (3|5|7|8|9)
+    [InlineData("091234567", false)]    // thiếu số
+    [InlineData("a912345678", false)]   // chứa ký tự
+    public void Phone_DataAnnotation_ShouldValidate(string phone, bool valid)
+    {
+        var model = new Staff
+        {
+            StaffId = "NVB",
+            Name = "B",
+            Email = "test@example.com",
+            Phone = phone,
+            StartDate = DateTime.Today
+        };
+        var results = new List<ValidationResult>();
+        var ctx = new ValidationContext(model);
+        var ok = Validator.TryValidateObject(model, ctx, results, validateAllProperties: true);
+
+        ok.Should().Be(valid);
+    }
+}
+
+File: FinalLabWeb/Controllers/HomeController.cs
+
+using System.Diagnostics;
+using Microsoft.AspNetCore.Mvc;
+using FinalLabWeb.Models;
+
+namespace FinalLabWeb.Controllers;
+
+public class HomeController : Controller
+{
+    private readonly ILogger<HomeController> _logger;
+
+    public HomeController(ILogger<HomeController> logger)
+    {
+        _logger = logger;
+    }
+
+    public IActionResult Index()
+    {
+        return View();
+    }
+
+    public IActionResult Privacy()
+    {
+        return View();
+    }
+
+    [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
+    public IActionResult Error()
+    {
+        return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
+    }
+}
+
+
+File: FinalLabWeb/Controllers/StaffsController.cs
+
+using System;
+using Microsoft.AspNetCore.Mvc;
+using FinalLabWeb.Models;
+using FinalLabWeb.Services;
+using Microsoft.AspNetCore.Hosting;
+using System.IO;
+using Microsoft.AspNetCore.Http;
+using System.Threading.Tasks;
+
+namespace FinalLabWeb.Controllers
+{
+    public class StaffsController : Controller
+    {
+        private readonly IStaffService _service;
+        private readonly IWebHostEnvironment _env;
+
+        public StaffsController(IStaffService service, IWebHostEnvironment env)
+        {
+            _service = service;
+            _env = env;
+        }
+
+        public IActionResult Index()
+        {
+            var all = _service.GetAll();
+            return View(all);
+        }
+
+        public IActionResult Details(Guid id)
+        {
+            var staff = _service.GetById(id);
+            if (staff == null) return NotFound();
+            return View(staff);
+        }
+
+        public IActionResult Create()
+        {
+            return View();
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Create(Staff staff, IFormFile photo)
+        {
+            if (!ModelState.IsValid)
+            {
+                Console.WriteLine("⚠️ ModelState invalid:");
+                foreach (var kv in ModelState)
+                {
+                    foreach (var err in kv.Value.Errors)
+                        Console.WriteLine($"{kv.Key}: {err.ErrorMessage}");
+                }
+                return View(staff);
+            }
+
+            if (photo != null && photo.Length > 0)
+            {
+                var uploads = Path.Combine(_env.WebRootPath, "uploads");
+                if (!Directory.Exists(uploads)) Directory.CreateDirectory(uploads);
+                var fileName = $"{Guid.NewGuid()}{Path.GetExtension(photo.FileName)}";
+                var filePath = Path.Combine(uploads, fileName);
+                using var stream = new FileStream(filePath, FileMode.Create);
+                await photo.CopyToAsync(stream);
+                staff.PhotoFileName = $"/uploads/{fileName}";
+            }
+
+            try
+            {
+                _service.Create(staff);
+            }
+            catch (ArgumentException ex)
+            {
+                ModelState.AddModelError("", ex.Message);
+                return View(staff);
+            }
+
+            return RedirectToAction(nameof(Index));
+        }
+
+        // GET: Edit
+        public IActionResult Edit(Guid id)
+        {
+            var staff = _service.GetById(id);
+            if (staff == null) return NotFound();
+            return View(staff);
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Edit(Guid id, Staff staff, IFormFile? photo)
+        {
+            var existing = _service.GetById(id);
+            if (existing == null) return NotFound();
+
+            // Xoá lỗi “photo required” sinh ra bởi binder (nếu có)
+            ModelState.Remove("photo");
+
+            // Đảm bảo update đúng bản ghi
+            staff.Id = id;
+
+            // Không upload ảnh mới -> giữ ảnh cũ
+            if (photo == null || photo.Length == 0)
+            {
+                staff.PhotoFileName = existing.PhotoFileName;
+            }
+            else
+            {
+                var uploads = Path.Combine(_env.WebRootPath, "uploads");
+                Directory.CreateDirectory(uploads);
+                var fileName = $"{Guid.NewGuid()}{Path.GetExtension(photo.FileName)}";
+                var filePath = Path.Combine(uploads, fileName);
+                using var stream = new FileStream(filePath, FileMode.Create);
+                await photo.CopyToAsync(stream);
+                staff.PhotoFileName = $"/uploads/{fileName}";
+            }
+
+            if (!ModelState.IsValid) return View(staff);
+
+            _service.Update(staff);
+            return RedirectToAction(nameof(Index));
+        }
+
+
+        // GET: Staffs/Delete/5
+        public IActionResult Delete(Guid id)
+        {
+            var staff = _service.GetById(id);
+            if (staff == null) return NotFound();
+            return View(staff);
+        }
+
+        // POST: Staffs/Delete/5
+        [HttpPost, ActionName("Delete")]
+        [ValidateAntiForgeryToken]
+        public IActionResult DeleteConfirmed(Guid id)
+        {
+            _service.Delete(id);
+            return RedirectToAction(nameof(Index));
+        }
+
+    }
+}
+
+
+File: FinalLabWeb/Models/Staff.cs
+
+using System;
+using System.ComponentModel.DataAnnotations;
+using Microsoft.AspNetCore.Http;
+
+namespace FinalLabWeb.Models
+{
+    public class Staff
+    {
+        public Guid Id { get; set; } = Guid.NewGuid();
+
+        [Required]
+        [Display(Name = "Staff ID")]
+        public string StaffId { get; set; }  // ví dụ "NV001"
+
+        [Required]
+        [Display(Name = "Full name")]
+        public string Name { get; set; }
+
+        [Required]
+        [Display(Name = "Email")]
+        [RegularExpression(@"^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$",
+            ErrorMessage = "Email không hợp lệ.")]
+        public string Email { get; set; }
+
+        [Required]
+        [Display(Name = "Phone")]
+        [RegularExpression(@"^(?:\+84|0)(?:3|5|7|8|9)\d{8}$", ErrorMessage = "Số điện thoại không hợp lệ.")]
+        public string Phone { get; set; }
+
+        [Required]
+        [Display(Name = "Starting date")]
+        [DataType(DataType.Date)]
+        public DateTime StartDate { get; set; }
+
+        // store filename or relative path
+        public string? PhotoFileName { get; set; }
+    }
+}
+
+
+File: FinalLabWeb/Repositories/InMemoryStaffRepository.cs
+
+// using System;
+// using System.Collections.Generic;
+// using System.Linq;
+// using FinalLabWeb.Models;
+
+// namespace FinalLabWeb.Repositories
+// {
+//     public class InMemoryStaffRepository : IStaffRepository
+//     {
+//         private readonly List<Staff> _data = new();
+
+//         public InMemoryStaffRepository()
+//         {
+//             // sample seed
+//             _data.Add(new Staff{
+//                 StaffId="NV001", Name="Nguyễn A", Email="a@example.com", Phone="0912345678", StartDate=DateTime.Parse("2022-01-01"), PhotoFileName=null
+//             });
+//         }
+
+//         public IEnumerable<Staff> GetAll() => _data;
+
+//         public Staff GetById(Guid id) => _data.FirstOrDefault(s => s.Id == id);
+
+//         public void Add(Staff staff)
+//         {
+//             _data.Add(staff);
+//         }
+
+//         public void Update(Staff staff)
+//         {
+//             var existing = _data.FirstOrDefault(s => s.Id == staff.Id);
+//             if (existing == null) throw new ArgumentException("Staff không tồn tại.");
+
+//             existing.StaffId = staff.StaffId;
+//             existing.Name = staff.Name;
+//             existing.Email = staff.Email;
+//             existing.Phone = staff.Phone;
+//             existing.StartDate = staff.StartDate;
+//             if (!string.IsNullOrEmpty(staff.PhotoFileName))
+//                 existing.PhotoFileName = staff.PhotoFileName;
+//         }
+
+//         public void Delete(Guid id)
+//         {
+//             var existing = _data.FirstOrDefault(s => s.Id == id);
+//             if (existing != null)
+//                 _data.Remove(existing);
+//         }
+
+//     }
+// }
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using FinalLabWeb.Models;
+
+namespace FinalLabWeb.Repositories
+{
+    public class InMemoryStaffRepository : IStaffRepository
+    {
+        private readonly List<Staff> _data = new();
+        private readonly Guid _instanceId = Guid.NewGuid();
+
+
+        public InMemoryStaffRepository()
+        {
+            Console.WriteLine($"Repo instance: {_instanceId}");
+            if (!_data.Any())
+            {
+                _data.Add(new Staff{
+                    StaffId="NV001", Name="Nguyễn A", Email="a@example.com",
+                    Phone="0912345678", StartDate=DateTime.Parse("2022-01-01")
+                });
+            }
+        }
+
+        public IEnumerable<Staff> GetAll() => _data;
+
+        public Staff GetById(Guid id) => _data.FirstOrDefault(s => s.Id == id);
+
+        public void Add(Staff staff)
+        {
+            _data.Add(staff);
+        }
+
+        public void Update(Staff staff)
+        {
+            var existing = _data.FirstOrDefault(s => s.Id == staff.Id);
+            if (existing == null) throw new ArgumentException("Staff không tồn tại.");
+
+            existing.StaffId = staff.StaffId;
+            existing.Name = staff.Name;
+            existing.Email = staff.Email;
+            existing.Phone = staff.Phone;
+            existing.StartDate = staff.StartDate;
+            if (!string.IsNullOrEmpty(staff.PhotoFileName))
+                existing.PhotoFileName = staff.PhotoFileName;
+        }
+
+        public void Delete(Guid id)
+        {
+            var existing = _data.FirstOrDefault(s => s.Id == id);
+            if (existing != null)
+                _data.Remove(existing);
+        }
+
+    }
+}
+
+
+File: FinalLabWeb/Repositories/IStaffRepository.cs
+
+using System.Collections.Generic;
+using FinalLabWeb.Models;
+
+namespace FinalLabWeb.Repositories
+{
+    public interface IStaffRepository
+    {
+        IEnumerable<Staff> GetAll();
+        Staff GetById(Guid id);
+        void Add(Staff staff);
+        
+        // Thêm 2 method mới
+        void Update(Staff staff);
+        void Delete(Guid id);
+        
+    }
+}
+
+
+File: FinalLabWeb/Services/IStaffService.cs
+
+using System;
+using System.Collections.Generic;
+using FinalLabWeb.Models;
+
+namespace FinalLabWeb.Services
+{
+    public interface IStaffService
+    {
+        IEnumerable<Staff> GetAll();
+        Staff GetById(Guid id);
+        void Create(Staff staff);
+        // Thêm
+        void Update(Staff staff);
+        void Delete(Guid id);
+    }
+}
+
+
+File: FinalLabWeb/Services/StaffService.cs
+
+using System;
+using System.Collections.Generic;
+using FinalLabWeb.Models;
+using FinalLabWeb.Repositories;
+using System.Linq;
+
+namespace FinalLabWeb.Services
+{
+    public class StaffService : IStaffService
+    {
+        private readonly IStaffRepository _repo;
+
+        public StaffService(IStaffRepository repo)
+        {
+            _repo = repo;
+        }
+
+        public IEnumerable<Staff> GetAll() => _repo.GetAll();
+
+        public Staff GetById(Guid id) => _repo.GetById(id);
+
+        public void Create(Staff staff)
+        {
+            // business rule example: staffId must be unique
+            foreach (var s in _repo.GetAll())
+            {
+                if (s.StaffId == staff.StaffId)
+                    throw new ArgumentException("StaffId must be unique.");
+            }
+
+            _repo.Add(staff);
+        }
+        public void Update(Staff staff)
+        {
+            var existing = _repo.GetById(staff.Id);
+            if (existing == null) throw new ArgumentException("Staff not found");
+            _repo.Update(staff);
+        }
+
+        public void Delete(Guid id)
+        {
+            var existing = _repo.GetAll().FirstOrDefault(s => s.Id == id);
+            if (existing != null)
+                _repo.Delete(id); // gọi Delete trong repository
+        }
+
+
+    }
+}
+
+
+File: FinalLabWeb/Views/Home/Index.cshtml
+
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+
+File: FinalLabWeb/Views/Home/Privacy.cshtml
+
+﻿@{
+    ViewData["Title"] = "Privacy Policy";
+}
+<h1>@ViewData["Title"]</h1>
+
+<p>Use this page to detail your site's privacy policy.</p>
+
+
+File: FinalLabWeb/Views/Shared/_Layout.cshtml
+
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - FinalLabWeb</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/FinalLabWeb.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">FinalLabWeb</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2025 - FinalLabWeb - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
+
+
+File: FinalLabWeb/Views/Shared/_Layout.cshtml.css
+
+﻿/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a {
+  color: #0077cc;
+}
+
+.btn-primary {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active, .nav-pills .show > .nav-link {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+
+
+File: FinalLabWeb/Views/Shared/_ValidationScriptsPartial.cshtml
+
+﻿<script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+<script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+
+
+File: FinalLabWeb/Views/Shared/Error.cshtml
+
+﻿@model ErrorViewModel
+@{
+    ViewData["Title"] = "Error";
+}
+
+<h1 class="text-danger">Error.</h1>
+<h2 class="text-danger">An error occurred while processing your request.</h2>
+
+@if (Model.ShowRequestId)
+{
+    <p>
+        <strong>Request ID:</strong> <code>@Model.RequestId</code>
+    </p>
+}
+
+<h3>Development Mode</h3>
+<p>
+    Swapping to <strong>Development</strong> environment will display more detailed information about the error that occurred.
+</p>
+<p>
+    <strong>The Development environment shouldn't be enabled for deployed applications.</strong>
+    It can result in displaying sensitive information from exceptions to end users.
+    For local debugging, enable the <strong>Development</strong> environment by setting the <strong>ASPNETCORE_ENVIRONMENT</strong> environment variable to <strong>Development</strong>
+    and restarting the app.
+</p>
+
+
+File: FinalLabWeb/Views/Staffs/Create.cshtml
+
+@model FinalLabWeb.Models.Staff
+@{
+    ViewData["Title"] = "Create Staff";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg border-0">
+        <div class="card-header bg-success text-white">
+            <h3 class="mb-0">Create New Staff</h3>
+        </div>
+
+        <div class="card-body">
+            <form asp-action="Create" method="post" enctype="multipart/form-data">
+                <div asp-validation-summary="All" class="text-danger mb-3"></div>
+
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label asp-for="StaffId" class="form-label fw-bold"></label>
+                        <input asp-for="StaffId" class="form-control" placeholder="Enter Staff ID" required />
+                        <span asp-validation-for="StaffId" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="Name" class="form-label fw-bold"></label>
+                        <input asp-for="Name" class="form-control" placeholder="Enter full name" required />
+                        <span asp-validation-for="Name" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="Email" class="form-label fw-bold"></label>
+                        <input 
+                            asp-for="Email" 
+                            class="form-control"
+                            pattern="^[A-Za-z0-9._%+\-]+@@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$"
+                            title="Please enter a valid email address" 
+                            required />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="Phone" class="form-label fw-bold"></label>
+                        <input 
+                            asp-for="Phone" 
+                            class="form-control"
+                            placeholder="e.g. 0901234567"
+                            pattern="^(?:\+84|0)(?:3|5|7|8|9)\d{8}$"
+                            title="Please enter a valid Vietnamese phone number"
+                            required />
+                        <span asp-validation-for="Phone" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="StartDate" class="form-label fw-bold"></label>
+                        <input asp-for="StartDate" class="form-control" type="date" required />
+                        <span asp-validation-for="StartDate" class="text-danger"></span>
+                    </div>
+
+                    <!-- Vùng upload & preview ảnh (đồng bộ với Edit) -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-bold">Photo</label>
+
+                        <!-- Hiển thị ảnh xem trước -->
+                        <div class="mb-2">
+                            <img id="photoPreview"
+                                 src="#"
+                                 alt="Photo preview"
+                                 class="img-thumbnail shadow-sm d-none"
+                                 style="max-width: 180px; border-radius: 8px;" />
+                        </div>
+
+                        <!-- Input chọn ảnh -->
+                        <input type="file" id="photoInput" name="photo" accept="image/*" class="form-control" required />
+                    </div>
+                </div>
+
+                <div class="mt-4 d-flex justify-content-between">
+                    <a asp-action="Index" class="btn btn-outline-secondary">Back to List</a>
+                    <button type="submit" class="btn btn-success px-4">Create Staff</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        // Hiển thị ảnh xem trước khi chọn file
+        document.getElementById("photoInput").addEventListener("change", function (event) {
+            const file = event.target.files[0];
+            const preview = document.getElementById("photoPreview");
+
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function (e) {
+                    preview.src = e.target.result;
+                    preview.classList.remove("d-none");
+                };
+                reader.readAsDataURL(file);
+            } else {
+                preview.src = "#";
+                preview.classList.add("d-none");
+            }
+        });
+    </script>
+}
+
+
+File: FinalLabWeb/Views/Staffs/Delete.cshtml
+
+@* @model FinalLabWeb.Models.Staff
+<h1>Delete Staff</h1>
+<p>Are you sure you want to delete @Model.Name?</p>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit">Yes, Delete</button>
+    <a asp-action="Index">Cancel</a>
+</form> *@
+
+@model FinalLabWeb.Models.Staff
+@{
+    ViewData["Title"] = "Delete Staff";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg border-0">
+        <div class="card-header bg-danger text-white">
+            <h3 class="mb-0">Delete Staff</h3>
+        </div>
+
+        <div class="card-body">
+            <div class="alert alert-warning" role="alert">
+                <strong>Warning:</strong> Are you sure you want to delete <strong>@Model.Name</strong>?<br />
+                This action cannot be undone.
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-md-8">
+                    <dl class="row mb-0">
+                        <dt class="col-sm-4 fw-bold text-secondary">Staff ID:</dt>
+                        <dd class="col-sm-8">@Model.StaffId</dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Email:</dt>
+                        <dd class="col-sm-8">@Model.Email</dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Phone:</dt>
+                        <dd class="col-sm-8">@Model.Phone</dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Start Date:</dt>
+                        <dd class="col-sm-8">@Model.StartDate.ToShortDateString()</dd>
+                    </dl>
+                </div>
+
+                <div class="col-md-4 text-center">
+                    @if (!string.IsNullOrEmpty(Model.PhotoFileName))
+                    {
+                        <img src="@Model.PhotoFileName"
+                             alt="Staff Photo"
+                             class="img-thumbnail shadow-sm mb-2"
+                             style="max-width: 200px; border-radius: 8px;" />
+                    }
+                    else
+                    {
+                        <div class="text-muted fst-italic">No photo available</div>
+                    }
+                </div>
+            </div>
+
+            <form asp-action="Delete" method="post">
+                <input type="hidden" asp-for="Id" />
+                <div class="d-flex justify-content-between">
+                    <a asp-action="Index" class="btn btn-outline-secondary">
+                        Cancel
+                    </a>
+                    <button type="submit" class="btn btn-danger px-4">
+                        Yes, Delete
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+File: FinalLabWeb/Views/Staffs/Details.cshtml
+
+@* @model FinalLabWeb.Models.Staff
+<h1>Staff detail</h1>
+<dl class="row">
+    <dt class="col-2">StaffId</dt><dd class="col-10">@Model.StaffId</dd>
+    <dt class="col-2">Name</dt><dd class="col-10">@Model.Name</dd>
+    <dt class="col-2">Email</dt><dd class="col-10">@Model.Email</dd>
+    <dt class="col-2">Phone</dt><dd class="col-10">@Model.Phone</dd>
+    <dt class="col-2">Start date</dt><dd class="col-10">@Model.StartDate.ToShortDateString()</dd>
+    <dt class="col-2">Photo</dt>
+    <dd class="col-10">
+        @if(!string.IsNullOrEmpty(Model.PhotoFileName)) {
+            <img src="@Model.PhotoFileName" width="150" />
+        }
+    </dd>
+</dl>
+<p><a asp-action="Index">Back to list</a></p> *@
+
+@model FinalLabWeb.Models.Staff
+@{
+    ViewData["Title"] = "Staff Details";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg border-0">
+        <div class="card-header bg-info text-white">
+            <h3 class="mb-0">Staff Details</h3>
+        </div>
+
+        <div class="card-body">
+            <div class="row mb-4">
+                <div class="col-md-8">
+                    <dl class="row mb-0">
+                        <dt class="col-sm-4 fw-bold text-secondary">Staff ID:</dt>
+                        <dd class="col-sm-8">@Model.StaffId</dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Name:</dt>
+                        <dd class="col-sm-8">@Model.Name</dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Email:</dt>
+                        <dd class="col-sm-8">@Model.Email</dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Phone:</dt>
+                        <dd class="col-sm-8">@Model.Phone</dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Start Date:</dt>
+                        <dd class="col-sm-8">@Model.StartDate.ToShortDateString()</dd>
+                    </dl>
+                </div>
+
+                <div class="col-md-4 text-center">
+                    @if (!string.IsNullOrEmpty(Model.PhotoFileName))
+                    {
+                        <img src="@Model.PhotoFileName"
+                             alt="Staff Photo"
+                             class="img-thumbnail shadow-sm mb-2"
+                             style="max-width: 200px; border-radius: 8px;" />
+                    }
+                    else
+                    {
+                        <div class="text-muted fst-italic">No photo available</div>
+                    }
+                </div>
+            </div>
+
+            <div class="d-flex justify-content-between">
+                <a asp-action="Index" class="btn btn-outline-secondary">Back to List</a>
+                <div>
+                    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary me-2">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger">Delete</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+File: FinalLabWeb/Views/Staffs/Edit.cshtml
+
+@model FinalLabWeb.Models.Staff
+@{
+    ViewData["Title"] = "Edit Staff";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg border-0">
+        <div class="card-header bg-primary text-white">
+            <h3 class="mb-0">Edit Staff</h3>
+        </div>
+
+        <div class="card-body">
+            <form asp-action="Edit" asp-route-id="@Model.Id" method="post" enctype="multipart/form-data">
+                <div asp-validation-summary="All" class="text-danger mb-3"></div>
+
+                <input type="hidden" asp-for="Id" />
+
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label asp-for="StaffId" class="form-label fw-bold"></label>
+                        <input asp-for="StaffId" class="form-control" placeholder="Enter Staff ID" />
+                        <span asp-validation-for="StaffId" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="Name" class="form-label fw-bold"></label>
+                        <input asp-for="Name" class="form-control" placeholder="Enter full name" />
+                        <span asp-validation-for="Name" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="Email" class="form-label fw-bold"></label>
+                        <input asp-for="Email" class="form-control" placeholder="example@email.com" />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="Phone" class="form-label fw-bold"></label>
+                        <input asp-for="Phone" class="form-control" placeholder="e.g. 0901234567" />
+                        <span asp-validation-for="Phone" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="StartDate" class="form-label fw-bold"></label>
+                        <input asp-for="StartDate" class="form-control" type="date" />
+                        <span asp-validation-for="StartDate" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label fw-bold">Photo</label>
+                        <div class="mb-2">
+                            <img id="photoPreview" 
+                                src="@Model.PhotoFileName" 
+                                alt="Staff Photo" 
+                                class="img-thumbnail shadow-sm" 
+                                style="max-width: 180px; border-radius: 8px;" />
+                        </div>
+                        <input type="file" name="photo" accept="image/*" class="form-control" 
+                            onchange="previewPhoto(this)" />
+                    </div>
+
+
+                <div class="mt-4 d-flex justify-content-between">
+                    <a asp-action="Index" class="btn btn-outline-secondary">Back to List</a>
+                    <button type="submit" class="btn btn-primary px-4">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        function previewPhoto(input) {
+            if (input.files && input.files[0]) {
+                var reader = new FileReader();
+                reader.onload = function (e) {
+                    document.getElementById('photoPreview').src = e.target.result;
+                }
+                reader.readAsDataURL(input.files[0]);
+            }
+        }
+    </script>
+}
+
+
+
+File: FinalLabWeb/Views/Staffs/Index.cshtml
+
+@model IEnumerable<FinalLabWeb.Models.Staff>
+@{
+    ViewData["Title"] = "Staffs";
+}
+
+<h1>All Staffs</h1>
+<p>
+    <a asp-action="Create" class="btn btn-success">+ Create New Staff</a>
+</p>
+
+<table class="table table-striped table-hover align-middle">
+    <thead class="table-dark">
+        <tr class="text-center">
+            <th>StaffId</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Start</th>
+            <th>Photo</th>
+            <th style="width:180px;">Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+    @foreach(var s in Model)
+    {
+        <tr class="text-center">
+            <td>@s.StaffId</td>
+            <td class="text-start">@s.Name</td>
+            <td>@s.Email</td>
+            <td>@s.Phone</td>
+            <td>@s.StartDate.ToShortDateString()</td>
+            <td>
+                @if(!string.IsNullOrEmpty(s.PhotoFileName))
+                {
+                    <img src="@s.PhotoFileName" alt="Staff Photo" class="img-thumbnail" style="max-width:60px; border-radius:6px;" />
+                }
+                else
+                {
+                    <span class="text-muted fst-italic">No photo</span>
+                }
+            </td>
+            <td>
+                <div class="d-flex justify-content-center gap-1">
+                    <a asp-action="Details" asp-route-id="@s.Id" class="btn btn-info btn-sm text-white">View</a>
+                    <a asp-action="Edit" asp-route-id="@s.Id" class="btn btn-primary btn-sm">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@s.Id" class="btn btn-danger btn-sm">Delete</a>
+                </div>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>
+
+
+File: FinalLabWeb/Views/_ViewImports.cshtml
+
+﻿@using FinalLabWeb
+@using FinalLabWeb.Models
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+
+File: FinalLabWeb/Views/_ViewStart.cshtml
+
+﻿@{
+    Layout = "_Layout";
+}
+
+
+File: FinalLabWeb/Program.cs
+
+var builder = WebApplication.CreateBuilder(args);
+
+// Add services to the container.
+builder.Services.AddControllersWithViews();
+
+// register repository + service
+builder.Services.AddSingleton<FinalLabWeb.Repositories.IStaffRepository, FinalLabWeb.Repositories.InMemoryStaffRepository>();
+builder.Services.AddScoped<FinalLabWeb.Services.IStaffService, FinalLabWeb.Services.StaffService>();
+
+
+
+var app = builder.Build();
+
+if (!app.Environment.IsDevelopment())
+{
+    app.UseExceptionHandler("/Home/Error");
+}
+app.UseStaticFiles();
+app.UseRouting();
+app.MapControllerRoute(
+    name: "default",
+    pattern: "{controller=Staffs}/{action=Index}/{id?}");
+
+app.Run();
+public partial class Program { }

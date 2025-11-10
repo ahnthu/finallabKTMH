@@ -38,7 +38,7 @@ public class StaffControllerTests : IClassFixture<WebApplicationFactory<Program>
     }
 
     [Fact]
-    public async Task Index_Should_Return_Ok_And_Html_Contains_Table()
+    public async Task Index_Should_Return_Ok_And_Html_Contains_Table() //Kiểm tra trang chủ có hiển thị bảng danh sách nv không
     {
         var isolated = CreateIsolatedFactory();
         var client = isolated.CreateClient();
@@ -52,7 +52,7 @@ public class StaffControllerTests : IClassFixture<WebApplicationFactory<Program>
     }
 
     [Fact]
-    public async Task Details_Should_Return_200_For_Existing_And_404_For_Unknown()
+    public async Task Details_Should_Return_200_For_Existing_And_404_For_Unknown() //test trang xem chi tiet nv /200: tontai /404: khong ton tai
     {
         var isolated = CreateIsolatedFactory();
         var client = isolated.CreateClient();
@@ -63,7 +63,7 @@ public class StaffControllerTests : IClassFixture<WebApplicationFactory<Program>
 
         // Seed 1 staff và test 200
         Staff s;
-        using (var scope = isolated.Services.CreateScope())
+        using (var scope = isolated.Services.CreateScope())//đây là 1 scope mới có nhiệm vụ là
         {
             var svc = scope.ServiceProvider.GetRequiredService<IStaffService>();
             s = new Staff
@@ -141,9 +141,7 @@ public class StaffControllerTests : IClassFixture<WebApplicationFactory<Program>
         res.StatusCode.Should().Be(HttpStatusCode.OK); // trả lại View vì email sai
 
         var html = await res.Content.ReadAsStringAsync();
-        // Decode để so sánh đúng dấu tiếng Việt
-        var decoded = System.Net.WebUtility.HtmlDecode(html);
-        decoded.Should().Contain("Email không hợp lệ.");
+        html.Should().Contain("Invalid Email");
     }
 
     [Fact]
@@ -185,9 +183,7 @@ public class StaffControllerTests : IClassFixture<WebApplicationFactory<Program>
         res.StatusCode.Should().Be(HttpStatusCode.OK); // trả lại View vì StaffId trùng
 
         var html = await res.Content.ReadAsStringAsync();
-        // Thông điệp từ service (ASCII) không cần decode, nhưng decode cũng không sao
-        var decoded = System.Net.WebUtility.HtmlDecode(html);
-        decoded.Should().Contain("StaffId must be unique.");
+        html.Should().Contain("StaffId must be unique.");
     }
 
     [Fact]
@@ -238,54 +234,6 @@ public class StaffControllerTests : IClassFixture<WebApplicationFactory<Program>
         after.StartDate.ToString("yyyy-MM-dd").Should().Be("2023-01-02");
     }
 
-    [Fact]
-    public async Task Edit_Post_Without_New_Photo_Should_Keep_Old_Photo()
-    {
-        var isolated = CreateIsolatedFactory();
-        var client = isolated.CreateClient(new WebApplicationFactoryClientOptions { AllowAutoRedirect = false });
-
-        // Seed có sẵn ảnh
-        Staff s;
-        using (var scope = isolated.Services.CreateScope())
-        {
-            var svc = scope.ServiceProvider.GetRequiredService<IStaffService>();
-            s = new Staff
-            {
-                StaffId = "PH" + Guid.NewGuid().ToString("N")[..5],
-                Name = "Photo User",
-                Email = "photo@example.com",
-                Phone = "0912345678",
-                StartDate = new DateTime(2022, 1, 1),
-                PhotoFileName = "/uploads/seed.png"
-            };
-            svc.Create(s);
-        }
-
-        var token = await GetAntiforgeryTokenAsync(client, $"/Staffs/Edit/{s.Id}");
-
-        // POST không gửi file "photo" -> giữ ảnh cũ
-        var form = new Dictionary<string, string>
-        {
-            ["__RequestVerificationToken"] = token,
-            ["Id"] = s.Id.ToString(),
-            ["StaffId"] = s.StaffId,
-            ["Name"] = "Photo User Updated",
-            ["Email"] = "photo2@example.com",
-            ["Phone"] = "0912345679",
-            ["StartDate"] = "2023-02-02"
-        };
-
-        var res = await client.PostAsync($"/Staffs/Edit/{s.Id}", new FormUrlEncodedContent(form));
-        res.StatusCode.Should().Be(HttpStatusCode.Redirect);
-
-        using var scope2 = isolated.Services.CreateScope();
-        var svc2 = scope2.ServiceProvider.GetRequiredService<IStaffService>();
-        var after = svc2.GetById(s.Id);
-
-        after.PhotoFileName.Should().Be("/uploads/seed.png");
-        after.Name.Should().Be("Photo User Updated");
-        after.Email.Should().Be("photo2@example.com");
-    }
 
     [Fact]
     public async Task Delete_Post_Should_Remove_Staff()

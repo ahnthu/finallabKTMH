@@ -78,7 +78,7 @@ public class StaffServiceTests
         var found = service.GetById(s.Id);
         found.Should().NotBeNull();
         found!.StaffId.Should().Be("NVGET");
-        found.Name.Should().Be("Get Me");
+        found!.Name.Should().Be("Get Me");
     }
 
     [Fact]
@@ -163,6 +163,9 @@ public class StaffServiceTests
     [InlineData("bad@", false)]
     [InlineData("bad@domain", false)]
     [InlineData("a+b@domain.co", true)]
+    [InlineData("", false)]
+    [InlineData(null, false)]
+
     public void Email_DataAnnotation_ShouldValidate(string email, bool valid)
     {
         var model = new Staff
@@ -182,10 +185,18 @@ public class StaffServiceTests
 
     [Theory]
     [InlineData("0912345678", true)]
+    [InlineData("555-5555-555", true)]
+    [InlineData("+48 504 203 260", true)]
+    [InlineData("+48 (12) 504 203", true)]
+    [InlineData("+48 (12) 504-203", true)]
+    [InlineData("+48(12)50420326", true)]
     [InlineData("+84912345678", true)]
-    [InlineData("0123456789", false)]   // đầu 01 không thuộc (3|5|7|8|9)
-    [InlineData("091234567", false)]    // thiếu số
-    [InlineData("a912345678", false)]   // chứa ký tự
+    [InlineData("a912345678", false)]
+    [InlineData("+48 504 203 260@@", false)]
+    [InlineData("+48.504.203.260", false)]
+    [InlineData("+55(123) 456-78-90-", false)]
+    [InlineData("", false)]
+    [InlineData(null, false)]
     public void Phone_DataAnnotation_ShouldValidate(string phone, bool valid)
     {
         var model = new Staff
