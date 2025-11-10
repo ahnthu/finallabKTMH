@@ -10,7 +10,7 @@ namespace FinalLabWeb.Models
 
         [Required]
         [Display(Name = "Staff ID")]
-        public string StaffId { get; set; }  // ví dụ "NV001"
+        public string StaffId { get; set; }
 
         [Required]
         [Display(Name = "Full name")]
@@ -32,7 +32,6 @@ namespace FinalLabWeb.Models
         [DataType(DataType.Date)]
         public DateTime StartDate { get; set; }
 
-        // store filename or relative path
         public string? PhotoFileName { get; set; }
     }
 }

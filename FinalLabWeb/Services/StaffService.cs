@@ -41,7 +41,7 @@ namespace FinalLabWeb.Services
         {
             var existing = _repo.GetAll().FirstOrDefault(s => s.Id == id);
             if (existing != null)
-                _repo.Delete(id); // gọi Delete trong repository
+                _repo.Delete(id);
         }
 
 

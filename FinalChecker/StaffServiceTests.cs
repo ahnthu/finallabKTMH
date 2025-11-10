@@ -17,18 +17,18 @@ public class StaffServiceTests
 
         service.Create(new Staff
         {
-            StaffId = "NVX",
-            Name = "A",
-            Email = "a@b.com",
+            StaffId = "NV01",
+            Name = "Nguyen Van Mot",
+            Email = "nguyenvanmot@gmail.com.com",
             Phone = "0912345678",
             StartDate = new DateTime(2022, 1, 1)
         });
 
         var newStaff = new Staff
         {
-            StaffId = "NVX", // trùng
-            Name = "B",
-            Email = "b@b.com",
+            StaffId = "NV01", // trùng
+            Name = "Nguyen Van Mot Trung",
+            Email = "nguyenvanmottrung@gmail.com",
             Phone = "0912345679",
             StartDate = new DateTime(2022, 1, 2)
         };
@@ -36,8 +36,6 @@ public class StaffServiceTests
         Action act = () => service.Create(newStaff);
 
         act.Should().Throw<ArgumentException>();
-        // Nếu muốn khóa chặt message:
-        // act.Should().Throw<ArgumentException>().WithMessage("StaffId must be unique.");
     }
 
     [Fact]
@@ -48,9 +46,9 @@ public class StaffServiceTests
 
         service.Create(new Staff
         {
-            StaffId = "NVZ",
-            Name = "Seed",
-            Email = "seed@example.com",
+            StaffId = "NV03",
+            Name = "Nguyen Thi Ba",
+            Email = "nguyenthiba@example.com",
             Phone = "0912345678",
             StartDate = new DateTime(2022, 1, 1)
         });
@@ -67,9 +65,9 @@ public class StaffServiceTests
 
         var s = new Staff
         {
-            StaffId = "NVGET",
-            Name = "Get Me",
-            Email = "get@example.com",
+            StaffId = "NV04",
+            Name = "Nguyen Van Tu",
+            Email = "nguyenvantu@example.com",
             Phone = "0912345678",
             StartDate = new DateTime(2022, 1, 1)
         };
@@ -77,8 +75,8 @@ public class StaffServiceTests
 
         var found = service.GetById(s.Id);
         found.Should().NotBeNull();
-        found!.StaffId.Should().Be("NVGET");
-        found.Name.Should().Be("Get Me");
+        found!.StaffId.Should().Be("NV04");
+        found.Name.Should().Be("Nguyen Van Tu");
     }
 
     [Fact]
@@ -89,9 +87,9 @@ public class StaffServiceTests
 
         var s = new Staff
         {
-            StaffId = "NV100",
-            Name = "Old",
-            Email = "old@example.com",
+            StaffId = "NV05",
+            Name = "Nguyen Thi Nam",
+            Email = "nguyenthinam@example.com",
             Phone = "0912345678",
             StartDate = new DateTime(2022, 1, 1)
         };
@@ -100,9 +98,9 @@ public class StaffServiceTests
         var updated = new Staff
         {
             Id = s.Id,
-            StaffId = "NV100",
-            Name = "New",
-            Email = "new@example.com",
+            StaffId = "NV05",
+            Name = "Nguyen Thi Nam New",
+            Email = "nguyenthinamnew@example.com",
             Phone = "0912345679",
             StartDate = new DateTime(2023, 1, 1)
         };
@@ -110,8 +108,8 @@ public class StaffServiceTests
         service.Update(updated);
 
         var after = service.GetById(s.Id);
-        after.Name.Should().Be("New");
-        after.Email.Should().Be("new@example.com");
+        after.Name.Should().Be("Nguyen Thi Nam New");
+        after.Email.Should().Be("nguyenthinamnew@example.com");
         after.Phone.Should().Be("0912345679");
         after.StartDate.Should().Be(new DateTime(2023, 1, 1));
     }
@@ -125,9 +123,9 @@ public class StaffServiceTests
         var ghost = new Staff
         {
             Id = Guid.NewGuid(),
-            StaffId = "NV999",
-            Name = "Ghost",
-            Email = "ghost@example.com",
+            StaffId = "NV06",
+            Name = "Nguyen Thi Sau",
+            Email = "nguyenthisau@example.com",
             Phone = "0912345678",
             StartDate = new DateTime(2022, 1, 1)
         };
@@ -145,9 +143,9 @@ public class StaffServiceTests
 
         var s = new Staff
         {
-            StaffId = "NVDEL",
-            Name = "Del",
-            Email = "del@example.com",
+            StaffId = "NV07",
+            Name = "Nguyen Van Bay",
+            Email = "nguyenvanbay@example.com",
             Phone = "0912345678",
             StartDate = new DateTime(2022, 1, 1)
         };
@@ -167,8 +165,8 @@ public class StaffServiceTests
     {
         var model = new Staff
         {
-            StaffId = "NVA",
-            Name = "A",
+            StaffId = "NV08",
+            Name = "Nguyen Thi Tam",
             Email = email,
             Phone = "0912345678",
             StartDate = DateTime.Today
@@ -190,9 +188,9 @@ public class StaffServiceTests
     {
         var model = new Staff
         {
-            StaffId = "NVB",
-            Name = "B",
-            Email = "test@example.com",
+            StaffId = "NV09",
+            Name = "Nguyen Van Chin",
+            Email = "nguyenvanchin@example.com",
             Phone = phone,
             StartDate = DateTime.Today
         };
